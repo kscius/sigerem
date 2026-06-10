@@ -1,0 +1,25 @@
+{
+  "name": "sigerem",
+  "private": true,
+  "version": "1.0.0",
+  "description": "SIGEREM - Sistema Inteligente de Gestion de Recursos Municipales",
+  "scripts": {
+    "dev": "pnpm -r --parallel run dev",
+    "dev:web": "pnpm --filter @sigerem/web dev",
+    "dev:api": "pnpm --filter @sigerem/api dev",
+    "build": "pnpm -r run build",
+    "lint": "pnpm -r run lint",
+    "test": "pnpm --filter @sigerem/api test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "bcrypt",
+      "@prisma/client",
+      "@prisma/engines",
+      "prisma"
+    ]
+  }
+}

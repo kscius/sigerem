@@ -1,0 +1,1955 @@
+[
+  {
+    "claveInegi": "21001",
+    "nombre": "Acajete",
+    "region": "Sierra Norte",
+    "poblacion": 72894,
+    "nivelRezago": "MEDIO",
+    "latitud": 19.1033,
+    "longitud": -97.93983
+  },
+  {
+    "claveInegi": "21002",
+    "nombre": "Acateno",
+    "region": "Sierra Nororiental",
+    "poblacion": 9170,
+    "nivelRezago": "ALTO",
+    "latitud": 20.10915,
+    "longitud": -97.2298
+  },
+  {
+    "claveInegi": "21003",
+    "nombre": "Acatlán",
+    "region": "Sierra Negra",
+    "poblacion": 37955,
+    "nivelRezago": "BAJO",
+    "latitud": 18.23585,
+    "longitud": -98.05789
+  },
+  {
+    "claveInegi": "21004",
+    "nombre": "Acatzingo",
+    "region": "Mixteca",
+    "poblacion": 63743,
+    "nivelRezago": "MEDIO",
+    "latitud": 19.02611,
+    "longitud": -97.76498
+  },
+  {
+    "claveInegi": "21005",
+    "nombre": "Acteopan",
+    "region": "Tehuacan",
+    "poblacion": 3070,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 18.75939,
+    "longitud": -98.67909
+  },
+  {
+    "claveInegi": "21006",
+    "nombre": "Ahuacatlán",
+    "region": "Serda",
+    "poblacion": 14542,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 20.02695,
+    "longitud": -97.86768
+  },
+  {
+    "claveInegi": "21007",
+    "nombre": "Ahuatlán",
+    "region": "Valles Centrales",
+    "poblacion": 3162,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 18.57566,
+    "longitud": -98.28281
+  },
+  {
+    "claveInegi": "21008",
+    "nombre": "Ahuazotepec",
+    "region": "Sierra Norte",
+    "poblacion": 11439,
+    "nivelRezago": "BAJO",
+    "latitud": 20.06116,
+    "longitud": -98.13362
+  },
+  {
+    "claveInegi": "21009",
+    "nombre": "Ahuehuetitla",
+    "region": "Sierra Nororiental",
+    "poblacion": 2207,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 18.23129,
+    "longitud": -98.19112
+  },
+  {
+    "claveInegi": "21010",
+    "nombre": "Ajalpan",
+    "region": "Sierra Negra",
+    "poblacion": 74768,
+    "nivelRezago": "ALTO",
+    "latitud": 18.42157,
+    "longitud": -97.12561
+  },
+  {
+    "claveInegi": "21011",
+    "nombre": "Albino Zertuche",
+    "region": "Mixteca",
+    "poblacion": 1885,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 18.01069,
+    "longitud": -98.54711
+  },
+  {
+    "claveInegi": "21012",
+    "nombre": "Aljojuca",
+    "region": "Tehuacan",
+    "poblacion": 6591,
+    "nivelRezago": "ALTO",
+    "latitud": 19.1026,
+    "longitud": -97.51742
+  },
+  {
+    "claveInegi": "21013",
+    "nombre": "Altepexi",
+    "region": "Serda",
+    "poblacion": 22629,
+    "nivelRezago": "MEDIO",
+    "latitud": 18.35634,
+    "longitud": -97.30037
+  },
+  {
+    "claveInegi": "21014",
+    "nombre": "Amixtlán",
+    "region": "Valles Centrales",
+    "poblacion": 4812,
+    "nivelRezago": "ALTO",
+    "latitud": 20.05581,
+    "longitud": -97.80068
+  },
+  {
+    "claveInegi": "21015",
+    "nombre": "Amozoc",
+    "region": "Sierra Norte",
+    "poblacion": 125876,
+    "nivelRezago": "BAJO",
+    "latitud": 19.04832,
+    "longitud": -98.055
+  },
+  {
+    "claveInegi": "21016",
+    "nombre": "Aquixtla",
+    "region": "Sierra Nororiental",
+    "poblacion": 9021,
+    "nivelRezago": "ALTO",
+    "latitud": 19.77229,
+    "longitud": -97.93024
+  },
+  {
+    "claveInegi": "21017",
+    "nombre": "Atempan",
+    "region": "Sierra Negra",
+    "poblacion": 29742,
+    "nivelRezago": "MEDIO",
+    "latitud": 19.81168,
+    "longitud": -97.44091
+  },
+  {
+    "claveInegi": "21018",
+    "nombre": "Atexcal",
+    "region": "Mixteca",
+    "poblacion": 3859,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 18.37557,
+    "longitud": -97.69008
+  },
+  {
+    "claveInegi": "21019",
+    "nombre": "Atlixco",
+    "region": "Tehuacan",
+    "poblacion": 141793,
+    "nivelRezago": "MUY_BAJO",
+    "latitud": 18.89907,
+    "longitud": -98.45229
+  },
+  {
+    "claveInegi": "21020",
+    "nombre": "Atoyatempan",
+    "region": "Serda",
+    "poblacion": 7704,
+    "nivelRezago": "ALTO",
+    "latitud": 18.80601,
+    "longitud": -97.90907
+  },
+  {
+    "claveInegi": "21021",
+    "nombre": "Atzala",
+    "region": "Valles Centrales",
+    "poblacion": 1512,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 18.54704,
+    "longitud": -98.54172
+  },
+  {
+    "claveInegi": "21022",
+    "nombre": "Atzitzihuacán",
+    "region": "Sierra Norte",
+    "poblacion": 12857,
+    "nivelRezago": "MEDIO",
+    "latitud": 18.82308,
+    "longitud": -98.60777
+  },
+  {
+    "claveInegi": "21023",
+    "nombre": "Atzitzintla",
+    "region": "Sierra Nororiental",
+    "poblacion": 9051,
+    "nivelRezago": "ALTO",
+    "latitud": 18.93379,
+    "longitud": -97.30399
+  },
+  {
+    "claveInegi": "21024",
+    "nombre": "Axutla",
+    "region": "Sierra Negra",
+    "poblacion": 976,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 18.18468,
+    "longitud": -98.39351
+  },
+  {
+    "claveInegi": "21025",
+    "nombre": "Ayotoxco de Guerrero",
+    "region": "Mixteca",
+    "poblacion": 8208,
+    "nivelRezago": "ALTO",
+    "latitud": 20.08399,
+    "longitud": -97.40878
+  },
+  {
+    "claveInegi": "21026",
+    "nombre": "Calpan",
+    "region": "Tehuacan",
+    "poblacion": 15271,
+    "nivelRezago": "MEDIO",
+    "latitud": 19.10644,
+    "longitud": -98.47622
+  },
+  {
+    "claveInegi": "21027",
+    "nombre": "Caltepec",
+    "region": "Serda",
+    "poblacion": 4128,
+    "nivelRezago": "ALTO",
+    "latitud": 18.14187,
+    "longitud": -97.48291
+  },
+  {
+    "claveInegi": "21028",
+    "nombre": "Camocuautla",
+    "region": "Valles Centrales",
+    "poblacion": 2758,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 20.03083,
+    "longitud": -97.75295
+  },
+  {
+    "claveInegi": "21029",
+    "nombre": "Caxhuacán",
+    "region": "Sierra Norte",
+    "poblacion": 3811,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 20.07349,
+    "longitud": -97.6063
+  },
+  {
+    "claveInegi": "21030",
+    "nombre": "Coatepec",
+    "region": "Sierra Nororiental",
+    "poblacion": 772,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 20.05515,
+    "longitud": -97.73105
+  },
+  {
+    "claveInegi": "21031",
+    "nombre": "Coatzingo",
+    "region": "Sierra Negra",
+    "poblacion": 2820,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 18.57117,
+    "longitud": -98.16492
+  },
+  {
+    "claveInegi": "21032",
+    "nombre": "Cohetzala",
+    "region": "Mixteca",
+    "poblacion": 1382,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 18.19049,
+    "longitud": -98.78853
+  },
+  {
+    "claveInegi": "21033",
+    "nombre": "Cohuecan",
+    "region": "Tehuacan",
+    "poblacion": 5403,
+    "nivelRezago": "ALTO",
+    "latitud": 18.74582,
+    "longitud": -98.71821
+  },
+  {
+    "claveInegi": "21034",
+    "nombre": "Coronango",
+    "region": "Serda",
+    "poblacion": 46836,
+    "nivelRezago": "BAJO",
+    "latitud": 19.13523,
+    "longitud": -98.29175
+  },
+  {
+    "claveInegi": "21035",
+    "nombre": "Coxcatlán",
+    "region": "Valles Centrales",
+    "poblacion": 20653,
+    "nivelRezago": "BAJO",
+    "latitud": 18.24559,
+    "longitud": -97.11723
+  },
+  {
+    "claveInegi": "21036",
+    "nombre": "Coyomeapan",
+    "region": "Sierra Norte",
+    "poblacion": 14806,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 18.28235,
+    "longitud": -96.96594
+  },
+  {
+    "claveInegi": "21037",
+    "nombre": "Coyotepec",
+    "region": "Sierra Nororiental",
+    "poblacion": 2334,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 18.40133,
+    "longitud": -97.81295
+  },
+  {
+    "claveInegi": "21038",
+    "nombre": "Cuapiaxtla de Madero",
+    "region": "Sierra Negra",
+    "poblacion": 10542,
+    "nivelRezago": "BAJO",
+    "latitud": 18.92019,
+    "longitud": -97.82638
+  },
+  {
+    "claveInegi": "21039",
+    "nombre": "Cuautempan",
+    "region": "Mixteca",
+    "poblacion": 9837,
+    "nivelRezago": "MEDIO",
+    "latitud": 19.91357,
+    "longitud": -97.79213
+  },
+  {
+    "claveInegi": "21040",
+    "nombre": "Cuautinchán",
+    "region": "Tehuacan",
+    "poblacion": 12340,
+    "nivelRezago": "MEDIO",
+    "latitud": 18.96165,
+    "longitud": -98.0451
+  },
+  {
+    "claveInegi": "21041",
+    "nombre": "Cuautlancingo",
+    "region": "Serda",
+    "poblacion": 137435,
+    "nivelRezago": "MUY_BAJO",
+    "latitud": 19.11671,
+    "longitud": -98.2561
+  },
+  {
+    "claveInegi": "21042",
+    "nombre": "Cuayuca de Andrade",
+    "region": "Valles Centrales",
+    "poblacion": 3315,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 18.44567,
+    "longitud": -98.18899
+  },
+  {
+    "claveInegi": "21043",
+    "nombre": "Cuetzalan del Progreso",
+    "region": "Sierra Norte",
+    "poblacion": 49864,
+    "nivelRezago": "MEDIO",
+    "latitud": 20.02798,
+    "longitud": -97.50058
+  },
+  {
+    "claveInegi": "21044",
+    "nombre": "Cuyoaco",
+    "region": "Sierra Nororiental",
+    "poblacion": 17139,
+    "nivelRezago": "BAJO",
+    "latitud": 19.59666,
+    "longitud": -97.57326
+  },
+  {
+    "claveInegi": "21045",
+    "nombre": "Chalchicomula de Sesma",
+    "region": "Sierra Negra",
+    "poblacion": 47410,
+    "nivelRezago": "BAJO",
+    "latitud": 18.97734,
+    "longitud": -97.42971
+  },
+  {
+    "claveInegi": "21046",
+    "nombre": "Chapulco",
+    "region": "Mixteca",
+    "poblacion": 8193,
+    "nivelRezago": "ALTO",
+    "latitud": 18.63964,
+    "longitud": -97.40364
+  },
+  {
+    "claveInegi": "21047",
+    "nombre": "Chiautla",
+    "region": "Tehuacan",
+    "poblacion": 21699,
+    "nivelRezago": "BAJO",
+    "latitud": 18.27657,
+    "longitud": -98.59919
+  },
+  {
+    "claveInegi": "21048",
+    "nombre": "Chiautzingo",
+    "region": "Serda",
+    "poblacion": 22039,
+    "nivelRezago": "BAJO",
+    "latitud": 19.1956,
+    "longitud": -98.51334
+  },
+  {
+    "claveInegi": "21049",
+    "nombre": "Chiconcuautla",
+    "region": "Valles Centrales",
+    "poblacion": 17382,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 20.08875,
+    "longitud": -97.96598
+  },
+  {
+    "claveInegi": "21050",
+    "nombre": "Chichiquila",
+    "region": "Sierra Norte",
+    "poblacion": 26928,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 19.20472,
+    "longitud": -97.07009
+  },
+  {
+    "claveInegi": "21051",
+    "nombre": "Chietla",
+    "region": "Sierra Nororiental",
+    "poblacion": 37030,
+    "nivelRezago": "BAJO",
+    "latitud": 18.51037,
+    "longitud": -98.62591
+  },
+  {
+    "claveInegi": "21052",
+    "nombre": "Chigmecatitlán",
+    "region": "Sierra Negra",
+    "poblacion": 1215,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 18.6488,
+    "longitud": -98.05935
+  },
+  {
+    "claveInegi": "21053",
+    "nombre": "Chignahuapan",
+    "region": "Mixteca",
+    "poblacion": 66464,
+    "nivelRezago": "BAJO",
+    "latitud": 19.82102,
+    "longitud": -98.13474
+  },
+  {
+    "claveInegi": "21054",
+    "nombre": "Chignautla",
+    "region": "Tehuacan",
+    "poblacion": 35223,
+    "nivelRezago": "MEDIO",
+    "latitud": 19.73556,
+    "longitud": -97.43656
+  },
+  {
+    "claveInegi": "21055",
+    "nombre": "Chila",
+    "region": "Serda",
+    "poblacion": 5082,
+    "nivelRezago": "ALTO",
+    "latitud": 17.96025,
+    "longitud": -97.87924
+  },
+  {
+    "claveInegi": "21056",
+    "nombre": "Chila de la Sal",
+    "region": "Valles Centrales",
+    "poblacion": 1317,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 18.13956,
+    "longitud": -98.47001
+  },
+  {
+    "claveInegi": "21057",
+    "nombre": "Honey",
+    "region": "Sierra Norte",
+    "poblacion": 6687,
+    "nivelRezago": "ALTO",
+    "latitud": 20.26016,
+    "longitud": -98.23888
+  },
+  {
+    "claveInegi": "21058",
+    "nombre": "Chilchotla",
+    "region": "Sierra Nororiental",
+    "poblacion": 21002,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 19.25827,
+    "longitud": -97.21356
+  },
+  {
+    "claveInegi": "21059",
+    "nombre": "Chinantla",
+    "region": "Sierra Negra",
+    "poblacion": 2846,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 18.23293,
+    "longitud": -98.27959
+  },
+  {
+    "claveInegi": "21060",
+    "nombre": "Domingo Arenas",
+    "region": "Mixteca",
+    "poblacion": 7982,
+    "nivelRezago": "ALTO",
+    "latitud": 19.13217,
+    "longitud": -98.44114
+  },
+  {
+    "claveInegi": "21061",
+    "nombre": "Eloxochitlán",
+    "region": "Tehuacan",
+    "poblacion": 14461,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 18.50678,
+    "longitud": -96.9267
+  },
+  {
+    "claveInegi": "21062",
+    "nombre": "Epatlán",
+    "region": "Serda",
+    "poblacion": 4943,
+    "nivelRezago": "ALTO",
+    "latitud": 18.61559,
+    "longitud": -98.37626
+  },
+  {
+    "claveInegi": "21063",
+    "nombre": "Esperanza",
+    "region": "Valles Centrales",
+    "poblacion": 14766,
+    "nivelRezago": "BAJO",
+    "latitud": 18.85903,
+    "longitud": -97.36463
+  },
+  {
+    "claveInegi": "21064",
+    "nombre": "Francisco Z. Mena",
+    "region": "Sierra Norte",
+    "poblacion": 17824,
+    "nivelRezago": "MEDIO",
+    "latitud": 20.71054,
+    "longitud": -97.81316
+  },
+  {
+    "claveInegi": "21065",
+    "nombre": "General Felipe Ángeles",
+    "region": "Sierra Nororiental",
+    "poblacion": 22694,
+    "nivelRezago": "MEDIO",
+    "latitud": 19.02072,
+    "longitud": -97.66751
+  },
+  {
+    "claveInegi": "21066",
+    "nombre": "Guadalupe",
+    "region": "Sierra Negra",
+    "poblacion": 6451,
+    "nivelRezago": "ALTO",
+    "latitud": 18.04838,
+    "longitud": -98.15115
+  },
+  {
+    "claveInegi": "21067",
+    "nombre": "Guadalupe Victoria",
+    "region": "Mixteca",
+    "poblacion": 18784,
+    "nivelRezago": "MEDIO",
+    "latitud": 19.31642,
+    "longitud": -97.38013
+  },
+  {
+    "claveInegi": "21068",
+    "nombre": "Hermenegildo Galeana",
+    "region": "Tehuacan",
+    "poblacion": 7011,
+    "nivelRezago": "ALTO",
+    "latitud": 20.11676,
+    "longitud": -97.73118
+  },
+  {
+    "claveInegi": "21069",
+    "nombre": "Huaquechula",
+    "region": "Serda",
+    "poblacion": 29233,
+    "nivelRezago": "MEDIO",
+    "latitud": 18.76929,
+    "longitud": -98.51717
+  },
+  {
+    "claveInegi": "21070",
+    "nombre": "Huatlatlauca",
+    "region": "Valles Centrales",
+    "poblacion": 6111,
+    "nivelRezago": "ALTO",
+    "latitud": 18.68379,
+    "longitud": -98.06784
+  },
+  {
+    "claveInegi": "21071",
+    "nombre": "Huauchinango",
+    "region": "Sierra Norte",
+    "poblacion": 103946,
+    "nivelRezago": "BAJO",
+    "latitud": 20.16621,
+    "longitud": -98.05174
+  },
+  {
+    "claveInegi": "21072",
+    "nombre": "Huehuetla",
+    "region": "Sierra Nororiental",
+    "poblacion": 17082,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 20.11386,
+    "longitud": -97.62197
+  },
+  {
+    "claveInegi": "21073",
+    "nombre": "Huehuetlán el Chico",
+    "region": "Sierra Negra",
+    "poblacion": 9760,
+    "nivelRezago": "BAJO",
+    "latitud": 18.38645,
+    "longitud": -98.72713
+  },
+  {
+    "claveInegi": "21074",
+    "nombre": "Huejotzingo",
+    "region": "Mixteca",
+    "poblacion": 90794,
+    "nivelRezago": "MUY_BAJO",
+    "latitud": 19.16712,
+    "longitud": -98.44878
+  },
+  {
+    "claveInegi": "21075",
+    "nombre": "Hueyapan",
+    "region": "Tehuacan",
+    "poblacion": 13080,
+    "nivelRezago": "MEDIO",
+    "latitud": 19.92183,
+    "longitud": -97.40113
+  },
+  {
+    "claveInegi": "21076",
+    "nombre": "Hueytamalco",
+    "region": "Serda",
+    "poblacion": 27600,
+    "nivelRezago": "MEDIO",
+    "latitud": 20.03061,
+    "longitud": -97.31017
+  },
+  {
+    "claveInegi": "21077",
+    "nombre": "Hueytlalpan",
+    "region": "Valles Centrales",
+    "poblacion": 5951,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 20.04315,
+    "longitud": -97.68416
+  },
+  {
+    "claveInegi": "21078",
+    "nombre": "Huitzilan de Serdán",
+    "region": "Sierra Norte",
+    "poblacion": 15928,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 19.94375,
+    "longitud": -97.7133
+  },
+  {
+    "claveInegi": "21079",
+    "nombre": "Huitziltepec",
+    "region": "Sierra Nororiental",
+    "poblacion": 5782,
+    "nivelRezago": "ALTO",
+    "latitud": 18.76693,
+    "longitud": -97.85963
+  },
+  {
+    "claveInegi": "21080",
+    "nombre": "Atlequizayan",
+    "region": "Sierra Negra",
+    "poblacion": 2633,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 20.01469,
+    "longitud": -97.62733
+  },
+  {
+    "claveInegi": "21081",
+    "nombre": "Ixcamilpa de Guerrero",
+    "region": "Mixteca",
+    "poblacion": 4065,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 18.03444,
+    "longitud": -98.71232
+  },
+  {
+    "claveInegi": "21082",
+    "nombre": "Ixcaquixtla",
+    "region": "Tehuacan",
+    "poblacion": 8804,
+    "nivelRezago": "ALTO",
+    "latitud": 18.48166,
+    "longitud": -97.83349
+  },
+  {
+    "claveInegi": "21083",
+    "nombre": "Ixtacamaxtitlán",
+    "region": "Serda",
+    "poblacion": 25319,
+    "nivelRezago": "MEDIO",
+    "latitud": 19.62404,
+    "longitud": -97.85842
+  },
+  {
+    "claveInegi": "21084",
+    "nombre": "Ixtepec",
+    "region": "Valles Centrales",
+    "poblacion": 6960,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 20.04064,
+    "longitud": -97.64144
+  },
+  {
+    "claveInegi": "21085",
+    "nombre": "Izúcar de Matamoros",
+    "region": "Sierra Norte",
+    "poblacion": 82809,
+    "nivelRezago": "MUY_BAJO",
+    "latitud": 18.50192,
+    "longitud": -98.44701
+  },
+  {
+    "claveInegi": "21086",
+    "nombre": "Jalpan",
+    "region": "Sierra Nororiental",
+    "poblacion": 12050,
+    "nivelRezago": "MEDIO",
+    "latitud": 20.45615,
+    "longitud": -97.87595
+  },
+  {
+    "claveInegi": "21087",
+    "nombre": "Jolalpan",
+    "region": "Sierra Negra",
+    "poblacion": 13308,
+    "nivelRezago": "MEDIO",
+    "latitud": 18.3072,
+    "longitud": -98.91566
+  },
+  {
+    "claveInegi": "21088",
+    "nombre": "Jonotla",
+    "region": "Mixteca",
+    "poblacion": 4457,
+    "nivelRezago": "ALTO",
+    "latitud": 20.04525,
+    "longitud": -97.5677
+  },
+  {
+    "claveInegi": "21089",
+    "nombre": "Jopala",
+    "region": "Tehuacan",
+    "poblacion": 12131,
+    "nivelRezago": "ALTO",
+    "latitud": 20.2064,
+    "longitud": -97.77798
+  },
+  {
+    "claveInegi": "21090",
+    "nombre": "Juan C. Bonilla",
+    "region": "Serda",
+    "poblacion": 23783,
+    "nivelRezago": "BAJO",
+    "latitud": 19.11933,
+    "longitud": -98.34546
+  },
+  {
+    "claveInegi": "21091",
+    "nombre": "Juan Galindo",
+    "region": "Valles Centrales",
+    "poblacion": 9828,
+    "nivelRezago": "MUY_BAJO",
+    "latitud": 20.2237,
+    "longitud": -97.99659
+  },
+  {
+    "claveInegi": "21092",
+    "nombre": "Juan N. Méndez",
+    "region": "Sierra Norte",
+    "poblacion": 5293,
+    "nivelRezago": "ALTO",
+    "latitud": 18.53209,
+    "longitud": -97.73988
+  },
+  {
+    "claveInegi": "21093",
+    "nombre": "Lafragua",
+    "region": "Sierra Nororiental",
+    "poblacion": 7650,
+    "nivelRezago": "ALTO",
+    "latitud": 19.2811,
+    "longitud": -97.29372
+  },
+  {
+    "claveInegi": "21094",
+    "nombre": "Libres",
+    "region": "Sierra Negra",
+    "poblacion": 37257,
+    "nivelRezago": "BAJO",
+    "latitud": 19.46915,
+    "longitud": -97.67614
+  },
+  {
+    "claveInegi": "21095",
+    "nombre": "La Magdalena Tlatlauquitepec",
+    "region": "Mixteca",
+    "poblacion": 650,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 18.74182,
+    "longitud": -98.10249
+  },
+  {
+    "claveInegi": "21096",
+    "nombre": "Mazapiltepec de Juárez",
+    "region": "Tehuacan",
+    "poblacion": 3176,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 19.15112,
+    "longitud": -97.69201
+  },
+  {
+    "claveInegi": "21097",
+    "nombre": "Mixtla",
+    "region": "Serda",
+    "poblacion": 2668,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 18.90772,
+    "longitud": -97.89171
+  },
+  {
+    "claveInegi": "21098",
+    "nombre": "Molcaxac",
+    "region": "Valles Centrales",
+    "poblacion": 6668,
+    "nivelRezago": "ALTO",
+    "latitud": 18.66862,
+    "longitud": -97.86981
+  },
+  {
+    "claveInegi": "21099",
+    "nombre": "Cañada Morelos",
+    "region": "Sierra Norte",
+    "poblacion": 20659,
+    "nivelRezago": "MEDIO",
+    "latitud": 18.73316,
+    "longitud": -97.42813
+  },
+  {
+    "claveInegi": "21100",
+    "nombre": "Naupan",
+    "region": "Sierra Nororiental",
+    "poblacion": 9310,
+    "nivelRezago": "ALTO",
+    "latitud": 20.24527,
+    "longitud": -98.10286
+  },
+  {
+    "claveInegi": "21101",
+    "nombre": "Nauzontla",
+    "region": "Sierra Negra",
+    "poblacion": 3317,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 19.96307,
+    "longitud": -97.58899
+  },
+  {
+    "claveInegi": "21102",
+    "nombre": "Nealtican",
+    "region": "Mixteca",
+    "poblacion": 14075,
+    "nivelRezago": "BAJO",
+    "latitud": 19.0612,
+    "longitud": -98.44712
+  },
+  {
+    "claveInegi": "21103",
+    "nombre": "Nicolás Bravo",
+    "region": "Tehuacan",
+    "poblacion": 6644,
+    "nivelRezago": "ALTO",
+    "latitud": 18.62752,
+    "longitud": -97.33754
+  },
+  {
+    "claveInegi": "21104",
+    "nombre": "Nopalucan",
+    "region": "Serda",
+    "poblacion": 27292,
+    "nivelRezago": "MEDIO",
+    "latitud": 19.19062,
+    "longitud": -97.8333
+  },
+  {
+    "claveInegi": "21105",
+    "nombre": "Ocotepec",
+    "region": "Valles Centrales",
+    "poblacion": 5077,
+    "nivelRezago": "ALTO",
+    "latitud": 19.55552,
+    "longitud": -97.67382
+  },
+  {
+    "claveInegi": "21106",
+    "nombre": "Ocoyucan",
+    "region": "Sierra Norte",
+    "poblacion": 42669,
+    "nivelRezago": "MEDIO",
+    "latitud": 18.93167,
+    "longitud": -98.31914
+  },
+  {
+    "claveInegi": "21107",
+    "nombre": "Olintla",
+    "region": "Sierra Nororiental",
+    "poblacion": 11993,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 20.11243,
+    "longitud": -97.67182
+  },
+  {
+    "claveInegi": "21108",
+    "nombre": "Oriental",
+    "region": "Sierra Negra",
+    "poblacion": 19903,
+    "nivelRezago": "BAJO",
+    "latitud": 19.3265,
+    "longitud": -97.58344
+  },
+  {
+    "claveInegi": "21109",
+    "nombre": "Pahuatlán",
+    "region": "Mixteca",
+    "poblacion": 20274,
+    "nivelRezago": "MEDIO",
+    "latitud": 20.29327,
+    "longitud": -98.13737
+  },
+  {
+    "claveInegi": "21110",
+    "nombre": "Palmar de Bravo",
+    "region": "Tehuacan",
+    "poblacion": 50226,
+    "nivelRezago": "MEDIO",
+    "latitud": 18.83501,
+    "longitud": -97.53558
+  },
+  {
+    "claveInegi": "21111",
+    "nombre": "Pantepec",
+    "region": "Serda",
+    "poblacion": 18528,
+    "nivelRezago": "MEDIO",
+    "latitud": 20.55491,
+    "longitud": -97.87683
+  },
+  {
+    "claveInegi": "21112",
+    "nombre": "Petlalcingo",
+    "region": "Valles Centrales",
+    "poblacion": 9350,
+    "nivelRezago": "MEDIO",
+    "latitud": 18.06912,
+    "longitud": -97.91588
+  },
+  {
+    "claveInegi": "21113",
+    "nombre": "Piaxtla",
+    "region": "Sierra Norte",
+    "poblacion": 4627,
+    "nivelRezago": "ALTO",
+    "latitud": 18.11397,
+    "longitud": -98.27075
+  },
+  {
+    "claveInegi": "21114",
+    "nombre": "Puebla",
+    "region": "Sierra Nororiental",
+    "poblacion": 1692181,
+    "nivelRezago": "MUY_BAJO",
+    "latitud": 19.00762,
+    "longitud": -98.17616
+  },
+  {
+    "claveInegi": "21115",
+    "nombre": "Quecholac",
+    "region": "Sierra Negra",
+    "poblacion": 57992,
+    "nivelRezago": "MEDIO",
+    "latitud": 18.94816,
+    "longitud": -97.63447
+  },
+  {
+    "claveInegi": "21116",
+    "nombre": "Quimixtlán",
+    "region": "Mixteca",
+    "poblacion": 22855,
+    "nivelRezago": "ALTO",
+    "latitud": 19.25374,
+    "longitud": -97.11339
+  },
+  {
+    "claveInegi": "21117",
+    "nombre": "Rafael Lara Grajales",
+    "region": "Tehuacan",
+    "poblacion": 15952,
+    "nivelRezago": "MUY_BAJO",
+    "latitud": 19.26486,
+    "longitud": -97.82624
+  },
+  {
+    "claveInegi": "21118",
+    "nombre": "Los Reyes de Juárez",
+    "region": "Serda",
+    "poblacion": 30021,
+    "nivelRezago": "BAJO",
+    "latitud": 18.96244,
+    "longitud": -97.8239
+  },
+  {
+    "claveInegi": "21119",
+    "nombre": "San Andrés Cholula",
+    "region": "Valles Centrales",
+    "poblacion": 154448,
+    "nivelRezago": "MUY_BAJO",
+    "latitud": 19.02414,
+    "longitud": -98.28975
+  },
+  {
+    "claveInegi": "21120",
+    "nombre": "San Antonio Cañada",
+    "region": "Sierra Norte",
+    "poblacion": 5938,
+    "nivelRezago": "ALTO",
+    "latitud": 18.49701,
+    "longitud": -97.27369
+  },
+  {
+    "claveInegi": "21121",
+    "nombre": "San Diego La Mesa Tochimiltzingo",
+    "region": "Sierra Nororiental",
+    "poblacion": 1270,
+    "nivelRezago": "ALTO",
+    "latitud": 18.76741,
+    "longitud": -98.33586
+  },
+  {
+    "claveInegi": "21122",
+    "nombre": "San Felipe Teotlalcingo",
+    "region": "Sierra Negra",
+    "poblacion": 11063,
+    "nivelRezago": "MUY_BAJO",
+    "latitud": 19.23152,
+    "longitud": -98.52594
+  },
+  {
+    "claveInegi": "21123",
+    "nombre": "San Felipe Tepatlán",
+    "region": "Mixteca",
+    "poblacion": 3793,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 20.11152,
+    "longitud": -97.78676
+  },
+  {
+    "claveInegi": "21124",
+    "nombre": "San Gabriel Chilac",
+    "region": "Tehuacan",
+    "poblacion": 15954,
+    "nivelRezago": "MEDIO",
+    "latitud": 18.31813,
+    "longitud": -97.38397
+  },
+  {
+    "claveInegi": "21125",
+    "nombre": "San Gregorio Atzompa",
+    "region": "Serda",
+    "poblacion": 9671,
+    "nivelRezago": "MUY_BAJO",
+    "latitud": 19.01049,
+    "longitud": -98.34562
+  },
+  {
+    "claveInegi": "21126",
+    "nombre": "San Jerónimo Tecuanipan",
+    "region": "Valles Centrales",
+    "poblacion": 6597,
+    "nivelRezago": "ALTO",
+    "latitud": 19.03492,
+    "longitud": -98.39375
+  },
+  {
+    "claveInegi": "21127",
+    "nombre": "San Jerónimo Xayacatlán",
+    "region": "Sierra Norte",
+    "poblacion": 3606,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 18.1985,
+    "longitud": -97.92169
+  },
+  {
+    "claveInegi": "21128",
+    "nombre": "San José Chiapa",
+    "region": "Sierra Nororiental",
+    "poblacion": 10443,
+    "nivelRezago": "MEDIO",
+    "latitud": 19.25467,
+    "longitud": -97.72857
+  },
+  {
+    "claveInegi": "21129",
+    "nombre": "San José Miahuatlán",
+    "region": "Sierra Negra",
+    "poblacion": 14018,
+    "nivelRezago": "MEDIO",
+    "latitud": 18.22887,
+    "longitud": -97.29007
+  },
+  {
+    "claveInegi": "21130",
+    "nombre": "San Juan Atenco",
+    "region": "Mixteca",
+    "poblacion": 3604,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 19.04707,
+    "longitud": -97.55189
+  },
+  {
+    "claveInegi": "21131",
+    "nombre": "San Juan Atzompa",
+    "region": "Tehuacan",
+    "poblacion": 975,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 18.7448,
+    "longitud": -98.03049
+  },
+  {
+    "claveInegi": "21132",
+    "nombre": "San Martín Texmelucan",
+    "region": "Serda",
+    "poblacion": 155738,
+    "nivelRezago": "MUY_BAJO",
+    "latitud": 19.26896,
+    "longitud": -98.42851
+  },
+  {
+    "claveInegi": "21133",
+    "nombre": "San Martín Totoltepec",
+    "region": "Valles Centrales",
+    "poblacion": 692,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 18.65772,
+    "longitud": -98.35524
+  },
+  {
+    "claveInegi": "21134",
+    "nombre": "San Matías Tlalancaleca",
+    "region": "Sierra Norte",
+    "poblacion": 20974,
+    "nivelRezago": "BAJO",
+    "latitud": 19.34665,
+    "longitud": -98.50282
+  },
+  {
+    "claveInegi": "21135",
+    "nombre": "San Miguel Ixitlán",
+    "region": "Sierra Nororiental",
+    "poblacion": 526,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 18.01192,
+    "longitud": -97.76989
+  },
+  {
+    "claveInegi": "21136",
+    "nombre": "San Miguel Xoxtla",
+    "region": "Sierra Negra",
+    "poblacion": 12461,
+    "nivelRezago": "MUY_BAJO",
+    "latitud": 19.17266,
+    "longitud": -98.30645
+  },
+  {
+    "claveInegi": "21137",
+    "nombre": "San Nicolás Buenos Aires",
+    "region": "Mixteca",
+    "poblacion": 10464,
+    "nivelRezago": "MEDIO",
+    "latitud": 19.22311,
+    "longitud": -97.49753
+  },
+  {
+    "claveInegi": "21138",
+    "nombre": "San Nicolás de los Ranchos",
+    "region": "Tehuacan",
+    "poblacion": 11780,
+    "nivelRezago": "MEDIO",
+    "latitud": 19.07943,
+    "longitud": -98.56693
+  },
+  {
+    "claveInegi": "21139",
+    "nombre": "San Pablo Anicano",
+    "region": "Serda",
+    "poblacion": 3759,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 18.14194,
+    "longitud": -98.13894
+  },
+  {
+    "claveInegi": "21140",
+    "nombre": "San Pedro Cholula",
+    "region": "Valles Centrales",
+    "poblacion": 138433,
+    "nivelRezago": "MUY_BAJO",
+    "latitud": 19.07296,
+    "longitud": -98.34313
+  },
+  {
+    "claveInegi": "21141",
+    "nombre": "San Pedro Yeloixtlahuaca",
+    "region": "Sierra Norte",
+    "poblacion": 3488,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 18.04067,
+    "longitud": -98.04404
+  },
+  {
+    "claveInegi": "21142",
+    "nombre": "San Salvador el Seco",
+    "region": "Sierra Nororiental",
+    "poblacion": 30639,
+    "nivelRezago": "BAJO",
+    "latitud": 19.15395,
+    "longitud": -97.61392
+  },
+  {
+    "claveInegi": "21143",
+    "nombre": "San Salvador el Verde",
+    "region": "Sierra Negra",
+    "poblacion": 34880,
+    "nivelRezago": "MUY_BAJO",
+    "latitud": 19.24459,
+    "longitud": -98.56134
+  },
+  {
+    "claveInegi": "21144",
+    "nombre": "San Salvador Huixcolotla",
+    "region": "Mixteca",
+    "poblacion": 16790,
+    "nivelRezago": "BAJO",
+    "latitud": 18.92652,
+    "longitud": -97.77233
+  },
+  {
+    "claveInegi": "21145",
+    "nombre": "San Sebastián Tlacotepec",
+    "region": "Tehuacan",
+    "poblacion": 13189,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 18.37958,
+    "longitud": -96.8288
+  },
+  {
+    "claveInegi": "21146",
+    "nombre": "Santa Catarina Tlaltempan",
+    "region": "Serda",
+    "poblacion": 749,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 18.6159,
+    "longitud": -98.07914
+  },
+  {
+    "claveInegi": "21147",
+    "nombre": "Santa Inés Ahuatempan",
+    "region": "Valles Centrales",
+    "poblacion": 6341,
+    "nivelRezago": "ALTO",
+    "latitud": 18.4033,
+    "longitud": -98.04927
+  },
+  {
+    "claveInegi": "21148",
+    "nombre": "Santa Isabel Cholula",
+    "region": "Sierra Norte",
+    "poblacion": 11498,
+    "nivelRezago": "MEDIO",
+    "latitud": 18.97483,
+    "longitud": -98.38532
+  },
+  {
+    "claveInegi": "21149",
+    "nombre": "Santiago Miahuatlán",
+    "region": "Sierra Nororiental",
+    "poblacion": 30309,
+    "nivelRezago": "MEDIO",
+    "latitud": 18.55546,
+    "longitud": -97.42487
+  },
+  {
+    "claveInegi": "21150",
+    "nombre": "Huehuetlán el Grande",
+    "region": "Sierra Negra",
+    "poblacion": 6105,
+    "nivelRezago": "ALTO",
+    "latitud": 18.75718,
+    "longitud": -98.15696
+  },
+  {
+    "claveInegi": "21151",
+    "nombre": "Santo Tomás Hueyotlipan",
+    "region": "Mixteca",
+    "poblacion": 9315,
+    "nivelRezago": "ALTO",
+    "latitud": 18.88752,
+    "longitud": -97.86522
+  },
+  {
+    "claveInegi": "21152",
+    "nombre": "Soltepec",
+    "region": "Tehuacan",
+    "poblacion": 12631,
+    "nivelRezago": "BAJO",
+    "latitud": 19.12066,
+    "longitud": -97.74609
+  },
+  {
+    "claveInegi": "21153",
+    "nombre": "Tecali de Herrera",
+    "region": "Serda",
+    "poblacion": 23625,
+    "nivelRezago": "BAJO",
+    "latitud": 18.887,
+    "longitud": -97.96823
+  },
+  {
+    "claveInegi": "21154",
+    "nombre": "Tecamachalco",
+    "region": "Valles Centrales",
+    "poblacion": 80771,
+    "nivelRezago": "BAJO",
+    "latitud": 18.8593,
+    "longitud": -97.73122
+  },
+  {
+    "claveInegi": "21155",
+    "nombre": "Tecomatlán",
+    "region": "Sierra Norte",
+    "poblacion": 6830,
+    "nivelRezago": "ALTO",
+    "latitud": 18.07142,
+    "longitud": -98.31905
+  },
+  {
+    "claveInegi": "21156",
+    "nombre": "Tehuacán",
+    "region": "Sierra Nororiental",
+    "poblacion": 327312,
+    "nivelRezago": "MUY_BAJO",
+    "latitud": 18.46129,
+    "longitud": -97.44508
+  },
+  {
+    "claveInegi": "21157",
+    "nombre": "Tehuitzingo",
+    "region": "Sierra Negra",
+    "poblacion": 12672,
+    "nivelRezago": "BAJO",
+    "latitud": 18.35319,
+    "longitud": -98.30395
+  },
+  {
+    "claveInegi": "21158",
+    "nombre": "Tenampulco",
+    "region": "Mixteca",
+    "poblacion": 6743,
+    "nivelRezago": "ALTO",
+    "latitud": 20.1892,
+    "longitud": -97.4016
+  },
+  {
+    "claveInegi": "21159",
+    "nombre": "Teopantlán",
+    "region": "Tehuacan",
+    "poblacion": 3836,
+    "nivelRezago": "ALTO",
+    "latitud": 18.72946,
+    "longitud": -98.2506
+  },
+  {
+    "claveInegi": "21160",
+    "nombre": "Teotlalco",
+    "region": "Serda",
+    "poblacion": 3689,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 18.45046,
+    "longitud": -98.83874
+  },
+  {
+    "claveInegi": "21161",
+    "nombre": "Tepanco de López",
+    "region": "Valles Centrales",
+    "poblacion": 22218,
+    "nivelRezago": "BAJO",
+    "latitud": 18.5539,
+    "longitud": -97.54302
+  },
+  {
+    "claveInegi": "21162",
+    "nombre": "Tepango de Rodríguez",
+    "region": "Sierra Norte",
+    "poblacion": 4155,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 20.00846,
+    "longitud": -97.78433
+  },
+  {
+    "claveInegi": "21163",
+    "nombre": "Tepatlaxco de Hidalgo",
+    "region": "Sierra Nororiental",
+    "poblacion": 18854,
+    "nivelRezago": "BAJO",
+    "latitud": 19.14522,
+    "longitud": -98.0036
+  },
+  {
+    "claveInegi": "21164",
+    "nombre": "Tepeaca",
+    "region": "Sierra Negra",
+    "poblacion": 84270,
+    "nivelRezago": "BAJO",
+    "latitud": 19.01193,
+    "longitud": -97.87616
+  },
+  {
+    "claveInegi": "21165",
+    "nombre": "Tepemaxalco",
+    "region": "Mixteca",
+    "poblacion": 1216,
+    "nivelRezago": "ALTO",
+    "latitud": 18.73975,
+    "longitud": -98.63294
+  },
+  {
+    "claveInegi": "21166",
+    "nombre": "Tepeojuma",
+    "region": "Tehuacan",
+    "poblacion": 8918,
+    "nivelRezago": "ALTO",
+    "latitud": 18.72177,
+    "longitud": -98.43127
+  },
+  {
+    "claveInegi": "21167",
+    "nombre": "Tepetzintla",
+    "region": "Serda",
+    "poblacion": 10373,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 19.94949,
+    "longitud": -97.85304
+  },
+  {
+    "claveInegi": "21168",
+    "nombre": "Tepexco",
+    "region": "Valles Centrales",
+    "poblacion": 7523,
+    "nivelRezago": "ALTO",
+    "latitud": 18.64632,
+    "longitud": -98.654
+  },
+  {
+    "claveInegi": "21169",
+    "nombre": "Tepexi de Rodríguez",
+    "region": "Sierra Norte",
+    "poblacion": 22331,
+    "nivelRezago": "BAJO",
+    "latitud": 18.49675,
+    "longitud": -97.93734
+  },
+  {
+    "claveInegi": "21170",
+    "nombre": "Tepeyahualco",
+    "region": "Sierra Nororiental",
+    "poblacion": 19200,
+    "nivelRezago": "MEDIO",
+    "latitud": 19.47961,
+    "longitud": -97.46328
+  },
+  {
+    "claveInegi": "21171",
+    "nombre": "Tepeyahualco de Cuauhtémoc",
+    "region": "Sierra Negra",
+    "poblacion": 3851,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 18.80631,
+    "longitud": -97.86668
+  },
+  {
+    "claveInegi": "21172",
+    "nombre": "Tetela de Ocampo",
+    "region": "Mixteca",
+    "poblacion": 27216,
+    "nivelRezago": "MEDIO",
+    "latitud": 19.81821,
+    "longitud": -97.78573
+  },
+  {
+    "claveInegi": "21173",
+    "nombre": "Teteles de Ávila Castillo",
+    "region": "Tehuacan",
+    "poblacion": 6653,
+    "nivelRezago": "ALTO",
+    "latitud": 19.85437,
+    "longitud": -97.44936
+  },
+  {
+    "claveInegi": "21174",
+    "nombre": "Teziutlán",
+    "region": "Serda",
+    "poblacion": 103583,
+    "nivelRezago": "MUY_BAJO",
+    "latitud": 19.86381,
+    "longitud": -97.35858
+  },
+  {
+    "claveInegi": "21175",
+    "nombre": "Tianguismanalco",
+    "region": "Valles Centrales",
+    "poblacion": 14432,
+    "nivelRezago": "MEDIO",
+    "latitud": 19.00019,
+    "longitud": -98.47915
+  },
+  {
+    "claveInegi": "21176",
+    "nombre": "Tilapa",
+    "region": "Sierra Norte",
+    "poblacion": 9664,
+    "nivelRezago": "BAJO",
+    "latitud": 18.6143,
+    "longitud": -98.54199
+  },
+  {
+    "claveInegi": "21177",
+    "nombre": "Tlacotepec de Benito Juárez",
+    "region": "Sierra Nororiental",
+    "poblacion": 48268,
+    "nivelRezago": "MEDIO",
+    "latitud": 18.65571,
+    "longitud": -97.62887
+  },
+  {
+    "claveInegi": "21178",
+    "nombre": "Tlacuilotepec",
+    "region": "Sierra Negra",
+    "poblacion": 17115,
+    "nivelRezago": "MEDIO",
+    "latitud": 20.37774,
+    "longitud": -97.9962
+  },
+  {
+    "claveInegi": "21179",
+    "nombre": "Tlachichuca",
+    "region": "Mixteca",
+    "poblacion": 31639,
+    "nivelRezago": "MUY_BAJO",
+    "latitud": 19.13361,
+    "longitud": -97.35212
+  },
+  {
+    "claveInegi": "21180",
+    "nombre": "Tlahuapan",
+    "region": "Tehuacan",
+    "poblacion": 41547,
+    "nivelRezago": "BAJO",
+    "latitud": 19.36228,
+    "longitud": -98.58532
+  },
+  {
+    "claveInegi": "21181",
+    "nombre": "Tlaltenango",
+    "region": "Serda",
+    "poblacion": 7425,
+    "nivelRezago": "ALTO",
+    "latitud": 19.1565,
+    "longitud": -98.34284
+  },
+  {
+    "claveInegi": "21182",
+    "nombre": "Tlanepantla",
+    "region": "Valles Centrales",
+    "poblacion": 5390,
+    "nivelRezago": "ALTO",
+    "latitud": 18.85701,
+    "longitud": -97.88532
+  },
+  {
+    "claveInegi": "21183",
+    "nombre": "Tlaola",
+    "region": "Sierra Norte",
+    "poblacion": 20433,
+    "nivelRezago": "ALTO",
+    "latitud": 20.16731,
+    "longitud": -97.90981
+  },
+  {
+    "claveInegi": "21184",
+    "nombre": "Tlapacoya",
+    "region": "Sierra Nororiental",
+    "poblacion": 6422,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 20.12982,
+    "longitud": -97.83828
+  },
+  {
+    "claveInegi": "21185",
+    "nombre": "Tlapanalá",
+    "region": "Sierra Negra",
+    "poblacion": 10344,
+    "nivelRezago": "MEDIO",
+    "latitud": 18.68996,
+    "longitud": -98.5362
+  },
+  {
+    "claveInegi": "21186",
+    "nombre": "Tlatlauquitepec",
+    "region": "Mixteca",
+    "poblacion": 55576,
+    "nivelRezago": "BAJO",
+    "latitud": 19.84214,
+    "longitud": -97.49935
+  },
+  {
+    "claveInegi": "21187",
+    "nombre": "Tlaxco",
+    "region": "Tehuacan",
+    "poblacion": 4934,
+    "nivelRezago": "ALTO",
+    "latitud": 20.39983,
+    "longitud": -98.04887
+  },
+  {
+    "claveInegi": "21188",
+    "nombre": "Tochimilco",
+    "region": "Serda",
+    "poblacion": 19315,
+    "nivelRezago": "MEDIO",
+    "latitud": 18.92247,
+    "longitud": -98.61221
+  },
+  {
+    "claveInegi": "21189",
+    "nombre": "Tochtepec",
+    "region": "Valles Centrales",
+    "poblacion": 22454,
+    "nivelRezago": "BAJO",
+    "latitud": 18.82845,
+    "longitud": -97.8212
+  },
+  {
+    "claveInegi": "21190",
+    "nombre": "Totoltepec de Guerrero",
+    "region": "Sierra Norte",
+    "poblacion": 1187,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 18.29154,
+    "longitud": -97.84805
+  },
+  {
+    "claveInegi": "21191",
+    "nombre": "Tulcingo",
+    "region": "Sierra Nororiental",
+    "poblacion": 9871,
+    "nivelRezago": "MEDIO",
+    "latitud": 17.97508,
+    "longitud": -98.39756
+  },
+  {
+    "claveInegi": "21192",
+    "nombre": "Tuzamapan de Galeana",
+    "region": "Sierra Negra",
+    "poblacion": 5924,
+    "nivelRezago": "ALTO",
+    "latitud": 20.10382,
+    "longitud": -97.53058
+  },
+  {
+    "claveInegi": "21193",
+    "nombre": "Tzicatlacoyan",
+    "region": "Mixteca",
+    "poblacion": 6476,
+    "nivelRezago": "ALTO",
+    "latitud": 18.8162,
+    "longitud": -98.04174
+  },
+  {
+    "claveInegi": "21194",
+    "nombre": "Venustiano Carranza",
+    "region": "Tehuacan",
+    "poblacion": 28395,
+    "nivelRezago": "BAJO",
+    "latitud": 20.50835,
+    "longitud": -97.68724
+  },
+  {
+    "claveInegi": "21195",
+    "nombre": "Vicente Guerrero",
+    "region": "Serda",
+    "poblacion": 26559,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 18.53035,
+    "longitud": -97.18206
+  },
+  {
+    "claveInegi": "21196",
+    "nombre": "Xayacatlán de Bravo",
+    "region": "Valles Centrales",
+    "poblacion": 1570,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 18.27825,
+    "longitud": -97.94651
+  },
+  {
+    "claveInegi": "21197",
+    "nombre": "Xicotepec",
+    "region": "Sierra Norte",
+    "poblacion": 80591,
+    "nivelRezago": "BAJO",
+    "latitud": 20.32662,
+    "longitud": -97.90263
+  },
+  {
+    "claveInegi": "21198",
+    "nombre": "Xicotlán",
+    "region": "Sierra Nororiental",
+    "poblacion": 1312,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 18.09563,
+    "longitud": -98.60058
+  },
+  {
+    "claveInegi": "21199",
+    "nombre": "Xiutetelco",
+    "region": "Sierra Negra",
+    "poblacion": 42934,
+    "nivelRezago": "MEDIO",
+    "latitud": 19.72254,
+    "longitud": -97.35992
+  },
+  {
+    "claveInegi": "21200",
+    "nombre": "Xochiapulco",
+    "region": "Mixteca",
+    "poblacion": 3443,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 19.84795,
+    "longitud": -97.64678
+  },
+  {
+    "claveInegi": "21201",
+    "nombre": "Xochiltepec",
+    "region": "Tehuacan",
+    "poblacion": 3375,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 18.6581,
+    "longitud": -98.33696
+  },
+  {
+    "claveInegi": "21202",
+    "nombre": "Xochitlán de Vicente Suárez",
+    "region": "Serda",
+    "poblacion": 13025,
+    "nivelRezago": "ALTO",
+    "latitud": 19.93889,
+    "longitud": -97.65361
+  },
+  {
+    "claveInegi": "21203",
+    "nombre": "Xochitlán Todos Santos",
+    "region": "Valles Centrales",
+    "poblacion": 7178,
+    "nivelRezago": "ALTO",
+    "latitud": 18.69581,
+    "longitud": -97.77793
+  },
+  {
+    "claveInegi": "21204",
+    "nombre": "Yaonáhuac",
+    "region": "Sierra Norte",
+    "poblacion": 7926,
+    "nivelRezago": "ALTO",
+    "latitud": 19.91962,
+    "longitud": -97.44248
+  },
+  {
+    "claveInegi": "21205",
+    "nombre": "Yehualtepec",
+    "region": "Sierra Nororiental",
+    "poblacion": 26392,
+    "nivelRezago": "MEDIO",
+    "latitud": 18.76755,
+    "longitud": -97.67825
+  },
+  {
+    "claveInegi": "21206",
+    "nombre": "Zacapala",
+    "region": "Sierra Negra",
+    "poblacion": 4647,
+    "nivelRezago": "ALTO",
+    "latitud": 18.58008,
+    "longitud": -98.05248
+  },
+  {
+    "claveInegi": "21207",
+    "nombre": "Zacapoaxtla",
+    "region": "Mixteca",
+    "poblacion": 57887,
+    "nivelRezago": "MEDIO",
+    "latitud": 19.85437,
+    "longitud": -97.58127
+  },
+  {
+    "claveInegi": "21208",
+    "nombre": "Zacatlán",
+    "region": "Tehuacan",
+    "poblacion": 87361,
+    "nivelRezago": "BAJO",
+    "latitud": 19.96492,
+    "longitud": -97.99901
+  },
+  {
+    "claveInegi": "21209",
+    "nombre": "Zapotitlán",
+    "region": "Serda",
+    "poblacion": 8595,
+    "nivelRezago": "ALTO",
+    "latitud": 18.27742,
+    "longitud": -97.5219
+  },
+  {
+    "claveInegi": "21210",
+    "nombre": "Zapotitlán de Méndez",
+    "region": "Valles Centrales",
+    "poblacion": 5675,
+    "nivelRezago": "ALTO",
+    "latitud": 20.00415,
+    "longitud": -97.69261
+  },
+  {
+    "claveInegi": "21211",
+    "nombre": "Zaragoza",
+    "region": "Sierra Norte",
+    "poblacion": 16752,
+    "nivelRezago": "MUY_BAJO",
+    "latitud": 19.74726,
+    "longitud": -97.56857
+  },
+  {
+    "claveInegi": "21212",
+    "nombre": "Zautla",
+    "region": "Sierra Nororiental",
+    "poblacion": 20717,
+    "nivelRezago": "MEDIO",
+    "latitud": 19.7143,
+    "longitud": -97.68269
+  },
+  {
+    "claveInegi": "21213",
+    "nombre": "Zihuateutla",
+    "region": "Sierra Negra",
+    "poblacion": 11967,
+    "nivelRezago": "ALTO",
+    "latitud": 20.2991,
+    "longitud": -97.7983
+  },
+  {
+    "claveInegi": "21214",
+    "nombre": "Zinacatepec",
+    "region": "Mixteca",
+    "poblacion": 18359,
+    "nivelRezago": "MEDIO",
+    "latitud": 18.32744,
+    "longitud": -97.22247
+  },
+  {
+    "claveInegi": "21215",
+    "nombre": "Zongozotla",
+    "region": "Tehuacan",
+    "poblacion": 4539,
+    "nivelRezago": "ALTO",
+    "latitud": 19.97654,
+    "longitud": -97.76052
+  },
+  {
+    "claveInegi": "21216",
+    "nombre": "Zoquiapan",
+    "region": "Serda",
+    "poblacion": 2452,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 20.00904,
+    "longitud": -97.59963
+  },
+  {
+    "claveInegi": "21217",
+    "nombre": "Zoquitlán",
+    "region": "Valles Centrales",
+    "poblacion": 20335,
+    "nivelRezago": "MUY_ALTO",
+    "latitud": 18.37711,
+    "longitud": -96.97867
+  }
+]

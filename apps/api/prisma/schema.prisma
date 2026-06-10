@@ -1,0 +1,447 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Rol {
+  MUNICIPAL
+  ESTATAL
+  ADMIN
+}
+
+enum NivelDependencia {
+  FEDERAL
+  ESTATAL
+}
+
+enum TipoPrograma {
+  FEDERAL
+  ESTATAL
+}
+
+enum EstatusNecesidad {
+  IDENTIFICADA
+  EN_ANALISIS
+  PROGRAMA_SUGERIDO
+  EN_GESTION
+  ATENDIDA
+}
+
+enum Prioridad {
+  BAJA
+  MEDIA
+  ALTA
+}
+
+enum EstadoDocumento {
+  PENDIENTE
+  CARGADO
+  EN_REVISION
+  VALIDADO
+  OBSERVADO
+}
+
+enum FormatoArchivo {
+  PDF
+  JPG
+  PNG
+}
+
+enum EstatusExpediente {
+  EN_INTEGRACION
+  LISTO_PARA_ENVIO
+  EN_REVISION_ESTATAL
+  APROBADO
+  OBSERVADO
+}
+
+enum NivelUrgencia {
+  CRITICA
+  ALTA
+  MODERADA
+}
+
+enum EstatusReporte {
+  RECIBIDO
+  CLASIFICADO
+  EN_ATENCION
+  ATENDIDO
+  CERRADO
+}
+
+enum NivelRezago {
+  MUY_BAJO
+  BAJO
+  MEDIO
+  ALTO
+  MUY_ALTO
+}
+
+enum IndicadorRiesgo {
+  VERDE
+  AMBAR
+  ROJO
+}
+
+enum TipoEvento {
+  CARGAR_DOC
+  SOLICITAR_REVISION
+  VALIDAR
+  OBSERVAR
+  ELIMINAR_DOC
+  CAMBIO_ESTATUS
+  LOGIN
+  ALTA_USUARIO
+  BAJA_USUARIO
+  RESET_PASSWORD
+  CAMBIO_ROL
+  CONFIG
+}
+
+enum DisponibilidadAsistente {
+  ACTIVO
+  EN_MANTENIMIENTO
+}
+
+model Municipio {
+  id                   BigInt      @id @default(autoincrement())
+  claveInegi           String      @unique @map("clave_inegi") @db.VarChar(5)
+  nombre               String      @db.VarChar(120)
+  region               String?     @db.VarChar(80)
+  poblacion            Int?
+  nivelRezago          NivelRezago @map("nivel_rezago")
+  latitud              Decimal?    @db.Decimal(9, 6)
+  longitud             Decimal?    @db.Decimal(9, 6)
+  contactoAyuntamiento Json?       @map("contacto_ayuntamiento") @db.JsonB
+  activo               Boolean     @default(true)
+  creadoEn             DateTime    @default(now()) @map("creado_en") @db.Timestamptz
+  actualizadoEn        DateTime    @updatedAt @map("actualizado_en") @db.Timestamptz
+
+  usuarios     Usuario[]
+  necesidades  Necesidad[]
+  expedientes  Expediente[]
+  reportes     ReporteCiudadano[]
+  asignaciones AsignacionAsesor[]
+
+  @@index([nombre])
+  @@index([nivelRezago])
+  @@map("municipio")
+}
+
+model Dependencia {
+  id          Int              @id @default(autoincrement())
+  nombre      String           @db.VarChar(150)
+  siglas      String           @unique @db.VarChar(20)
+  nivel       NivelDependencia
+  descripcion String?          @db.Text
+  contacto    Json?            @db.JsonB
+  activo      Boolean          @default(true)
+
+  programas Programa[]
+  usuarios  Usuario[]
+
+  @@map("dependencia")
+}
+
+model Categoria {
+  id          Int     @id @default(autoincrement())
+  nombre      String  @unique @db.VarChar(80)
+  slug        String  @unique @db.VarChar(80)
+  descripcion String? @db.Text
+  activo      Boolean @default(true)
+
+  necesidades       Necesidad[]
+  reportes          ReporteCiudadano[]
+  programas         ProgramaCategoria[]
+  catalogoSemantico CatalogoSemantico[]
+
+  @@index([slug])
+  @@map("categoria")
+}
+
+model CatalogoSemantico {
+  id          Int       @id @default(autoincrement())
+  categoriaId Int       @map("categoria_id")
+  categoria   Categoria @relation(fields: [categoriaId], references: [id], onDelete: Cascade)
+  terminos    String[]
+  activo      Boolean   @default(true)
+
+  @@index([categoriaId])
+  @@map("catalogo_semantico")
+}
+
+model EntradaFAQ {
+  id            Int      @id @default(autoincrement())
+  pregunta      String   @db.Text
+  respuesta     String   @db.Text
+  palabrasClave String[] @map("palabras_clave")
+  tema          String   @db.VarChar(80)
+  activo        Boolean  @default(true)
+  orden         Int      @default(0)
+
+  @@map("entrada_faq")
+}
+
+model Programa {
+  id                    BigInt       @id @default(autoincrement())
+  nombre                String       @db.VarChar(200)
+  descripcion           String       @db.Text
+  tipo                  TipoPrograma
+  dependenciaId         Int          @map("dependencia_id")
+  dependencia           Dependencia  @relation(fields: [dependenciaId], references: [id], onDelete: Restrict)
+  montoMaximo           Decimal?     @map("monto_maximo") @db.Decimal(14, 2)
+  vigenciaInicio        DateTime?    @map("vigencia_inicio") @db.Date
+  vigenciaFin           DateTime?    @map("vigencia_fin") @db.Date
+  requisitos            String?      @db.Text
+  criteriosElegibilidad String?      @map("criterios_elegibilidad") @db.Text
+  cobertura             String?      @db.VarChar(120)
+  activo                Boolean      @default(true)
+  creadoEn              DateTime     @default(now()) @map("creado_en") @db.Timestamptz
+  actualizadoEn         DateTime     @updatedAt @map("actualizado_en") @db.Timestamptz
+
+  expedientes          Expediente[]
+  documentosRequeridos DocumentoRequerido[]
+  categorias           ProgramaCategoria[]
+  necesidades          NecesidadPrograma[]
+  necesidadesSugeridas Necesidad[]          @relation("ProgramaSugerido")
+
+  @@index([nombre])
+  @@index([tipo, activo])
+  @@index([vigenciaFin])
+  @@map("programa")
+}
+
+model Usuario {
+  id             BigInt        @id @default(autoincrement())
+  username       String        @unique @db.VarChar(150)
+  email          String        @unique @db.VarChar(254)
+  password       String        @db.VarChar(128)
+  nombreCompleto String?       @map("nombre_completo") @db.VarChar(150)
+  rol            Rol
+  municipioId    BigInt?       @map("municipio_id")
+  municipio      Municipio?    @relation(fields: [municipioId], references: [id], onDelete: Restrict)
+  dependenciaId  Int?          @map("dependencia_id")
+  dependencia    Dependencia?  @relation(fields: [dependenciaId], references: [id], onDelete: Restrict)
+  isActive       Boolean       @default(true) @map("is_active")
+  ultimoAcceso   DateTime?     @map("ultimo_acceso") @db.Timestamptz
+  creadoEn       DateTime      @default(now()) @map("creado_en") @db.Timestamptz
+
+  necesidadesCreadas    Necesidad[]           @relation("NecesidadCreador")
+  documentosCargados    Documento[]           @relation("DocCargadoPor")
+  documentosValidados   Documento[]           @relation("DocValidadoPor")
+  expedientesAsesor     Expediente[]          @relation("AsesorExpediente")
+  asignacionesAsesor    AsignacionAsesor[]    @relation("AsesorAsignacion")
+  asignacionesCreadas   AsignacionAsesor[]    @relation("AsignadorAsesor")
+  reportesAtendidos     ReporteCiudadano[]
+  historial             HistorialAuditoria[]
+  configActualizaciones ConfiguracionSistema[]
+
+  @@index([email])
+  @@index([rol])
+  @@index([municipioId])
+  @@index([dependenciaId])
+  @@map("usuario")
+}
+
+model Necesidad {
+  id                 BigInt           @id @default(autoincrement())
+  titulo             String           @db.VarChar(200)
+  descripcion        String           @db.Text
+  categoriaId        Int              @map("categoria_id")
+  categoria          Categoria        @relation(fields: [categoriaId], references: [id], onDelete: Restrict)
+  municipioId        BigInt           @map("municipio_id")
+  municipio          Municipio        @relation(fields: [municipioId], references: [id], onDelete: Restrict)
+  ubicacionDetalle   String?          @map("ubicacion_detalle") @db.VarChar(255)
+  prioridad          Prioridad        @default(MEDIA)
+  estatus            EstatusNecesidad @default(IDENTIFICADA)
+  programaSugeridoId BigInt?          @map("programa_sugerido_id")
+  programaSugerido   Programa?        @relation("ProgramaSugerido", fields: [programaSugeridoId], references: [id], onDelete: SetNull)
+  notas              String?          @db.Text
+  creadoPorId        BigInt?          @map("creado_por_id")
+  creadoPor          Usuario?         @relation("NecesidadCreador", fields: [creadoPorId], references: [id], onDelete: SetNull)
+  fechaRegistro      DateTime         @default(now()) @map("fecha_registro") @db.Timestamptz
+  actualizadoEn      DateTime         @updatedAt @map("actualizado_en") @db.Timestamptz
+
+  expedientes Expediente[]
+  programas   NecesidadPrograma[]
+
+  @@index([municipioId, estatus])
+  @@index([categoriaId])
+  @@index([fechaRegistro])
+  @@map("necesidad")
+}
+
+model Expediente {
+  id                   BigInt            @id @default(autoincrement())
+  folio                String            @unique @db.VarChar(30)
+  municipioId          BigInt            @map("municipio_id")
+  municipio            Municipio         @relation(fields: [municipioId], references: [id], onDelete: Restrict)
+  programaId           BigInt            @map("programa_id")
+  programa             Programa          @relation(fields: [programaId], references: [id], onDelete: Restrict)
+  necesidadId          BigInt?           @map("necesidad_id")
+  necesidad            Necesidad?        @relation(fields: [necesidadId], references: [id], onDelete: SetNull)
+  estatus              EstatusExpediente @default(EN_INTEGRACION)
+  porcentajeAvance     Decimal           @default(0) @map("porcentaje_avance") @db.Decimal(5, 2)
+  indicadorRiesgo      IndicadorRiesgo?  @map("indicador_riesgo")
+  asesorAsignadoId     BigInt?           @map("asesor_asignado_id")
+  asesorAsignado       Usuario?          @relation("AsesorExpediente", fields: [asesorAsignadoId], references: [id], onDelete: SetNull)
+  fechaApertura        DateTime          @default(now()) @map("fecha_apertura") @db.Timestamptz
+  fechaUltimaActividad DateTime          @default(now()) @map("fecha_ultima_actividad") @db.Timestamptz
+  fechaEnvio           DateTime?         @map("fecha_envio") @db.Timestamptz
+
+  documentos Documento[]
+
+  @@unique([municipioId, programaId])
+  @@index([municipioId, estatus])
+  @@index([fechaUltimaActividad])
+  @@index([indicadorRiesgo])
+  @@map("expediente")
+}
+
+model DocumentoRequerido {
+  id          BigInt   @id @default(autoincrement())
+  programaId  BigInt   @map("programa_id")
+  programa    Programa @relation(fields: [programaId], references: [id], onDelete: Cascade)
+  nombre      String   @db.VarChar(200)
+  descripcion String?  @db.Text
+  obligatorio Boolean  @default(true)
+  orden       Int      @default(0)
+
+  documentos Documento[]
+
+  @@index([programaId])
+  @@map("documento_requerido")
+}
+
+model Documento {
+  id                   BigInt              @id @default(autoincrement())
+  expedienteId         BigInt              @map("expediente_id")
+  expediente           Expediente          @relation(fields: [expedienteId], references: [id], onDelete: Cascade)
+  documentoRequeridoId BigInt?             @map("documento_requerido_id")
+  documentoRequerido   DocumentoRequerido? @relation(fields: [documentoRequeridoId], references: [id], onDelete: SetNull)
+  nombre               String              @db.VarChar(200)
+  archivo              String?             @db.VarChar(500)
+  formato              FormatoArchivo?
+  tamanoBytes          Int?                @map("tamano_bytes")
+  estado               EstadoDocumento     @default(PENDIENTE)
+  observacion          String?             @db.Text
+  cargadoPorId         BigInt?             @map("cargado_por_id")
+  cargadoPor           Usuario?            @relation("DocCargadoPor", fields: [cargadoPorId], references: [id], onDelete: SetNull)
+  validadoPorId        BigInt?             @map("validado_por_id")
+  validadoPor          Usuario?            @relation("DocValidadoPor", fields: [validadoPorId], references: [id], onDelete: SetNull)
+  fechaCarga           DateTime?           @map("fecha_carga") @db.Timestamptz
+  fechaRevision        DateTime?           @map("fecha_revision") @db.Timestamptz
+  creadoEn             DateTime            @default(now()) @map("creado_en") @db.Timestamptz
+
+  @@index([expedienteId, estado])
+  @@index([fechaCarga])
+  @@map("documento")
+}
+
+model ReporteCiudadano {
+  id                 BigInt         @id @default(autoincrement())
+  descripcion        String         @db.Text
+  categoriaId        Int?           @map("categoria_id")
+  categoria          Categoria?     @relation(fields: [categoriaId], references: [id], onDelete: SetNull)
+  prioridad          Int?           @db.SmallInt
+  municipioId        BigInt?        @map("municipio_id")
+  municipio          Municipio?     @relation(fields: [municipioId], references: [id], onDelete: Restrict)
+  estatus            EstatusReporte @default(RECIBIDO)
+  clasificadoPorIa   Boolean        @default(true) @map("clasificado_por_ia")
+  confianzaIa        Decimal?       @map("confianza_ia") @db.Decimal(5, 2)
+  latitud            Decimal?       @db.Decimal(9, 6)
+  longitud           Decimal?       @db.Decimal(9, 6)
+  clusterRecurrencia String?        @map("cluster_recurrencia") @db.VarChar(40)
+  contactoCiudadano  Json?          @map("contacto_ciudadano") @db.JsonB
+  atendidoPorId      BigInt?        @map("atendido_por_id")
+  atendidoPor        Usuario?       @relation(fields: [atendidoPorId], references: [id], onDelete: SetNull)
+  fechaReporte       DateTime       @default(now()) @map("fecha_reporte") @db.Timestamptz
+  fechaAtencion      DateTime?      @map("fecha_atencion") @db.Timestamptz
+
+  @@index([municipioId, categoriaId])
+  @@index([prioridad])
+  @@index([fechaReporte])
+  @@index([clusterRecurrencia])
+  @@map("reporte_ciudadano")
+}
+
+model AsignacionAsesor {
+  id                  BigInt    @id @default(autoincrement())
+  asesorId            BigInt    @map("asesor_id")
+  asesor              Usuario   @relation("AsesorAsignacion", fields: [asesorId], references: [id], onDelete: Restrict)
+  municipioId         BigInt    @map("municipio_id")
+  municipio           Municipio @relation(fields: [municipioId], references: [id], onDelete: Cascade)
+  activo              Boolean   @default(true)
+  fechaAsignacion     DateTime  @default(now()) @map("fecha_asignacion") @db.Timestamptz
+  fechaBaja           DateTime? @map("fecha_baja") @db.Timestamptz
+  evaluacionDesempeno Decimal?  @map("evaluacion_desempeno") @db.Decimal(4, 2)
+  notasEvaluacion     String?   @map("notas_evaluacion") @db.Text
+  asignadoPorId       BigInt?   @map("asignado_por_id")
+  asignadoPor         Usuario?  @relation("AsignadorAsesor", fields: [asignadoPorId], references: [id], onDelete: SetNull)
+
+  @@index([asesorId])
+  @@index([municipioId])
+  @@index([activo])
+  @@map("asignacion_asesor")
+}
+
+model HistorialAuditoria {
+  id          BigInt     @id @default(autoincrement())
+  entidad     String     @db.VarChar(40)
+  entidadId   BigInt     @map("entidad_id")
+  tipoEvento  TipoEvento @map("tipo_evento")
+  descripcion String     @db.Text
+  usuarioId   BigInt?    @map("usuario_id")
+  usuario     Usuario?   @relation(fields: [usuarioId], references: [id], onDelete: SetNull)
+  datosPrevios Json?     @map("datos_previos") @db.JsonB
+  datosNuevos  Json?     @map("datos_nuevos") @db.JsonB
+  ipOrigen    String?    @map("ip_origen") @db.Inet
+  hashEvento  String?    @map("hash_evento") @db.VarChar(64)
+  hashPrevio  String?    @map("hash_previo") @db.VarChar(64)
+  fecha       DateTime   @default(now()) @db.Timestamptz
+
+  @@index([entidad, entidadId, fecha])
+  @@index([usuarioId, fecha])
+  @@index([tipoEvento])
+  @@map("historial_auditoria")
+}
+
+model ConfiguracionSistema {
+  id                      Int                   @id @default(autoincrement())
+  nombreInstitucion       String                @map("nombre_institucion") @db.VarChar(150)
+  periodoFiscal           String                @map("periodo_fiscal") @db.VarChar(9)
+  plazoAlertaEstancadoDias Int                   @default(15) @map("plazo_alerta_estancado_dias") @db.SmallInt
+  plazoAlertaCierreDias   Int                   @default(30) @map("plazo_alerta_cierre_dias") @db.SmallInt
+  umbralPrioridad         Json?                 @map("umbral_prioridad") @db.JsonB
+  notificaciones          Json?                 @db.JsonB
+  asistenteDisponibilidad DisponibilidadAsistente @default(ACTIVO) @map("asistente_disponibilidad")
+  actualizadoPorId        BigInt?               @map("actualizado_por_id")
+  actualizadoPor          Usuario?              @relation(fields: [actualizadoPorId], references: [id], onDelete: SetNull)
+  actualizadoEn           DateTime              @updatedAt @map("actualizado_en") @db.Timestamptz
+
+  @@map("configuracion_sistema")
+}
+
+model NecesidadPrograma {
+  necesidadId BigInt    @map("necesidad_id")
+  necesidad   Necesidad @relation(fields: [necesidadId], references: [id], onDelete: Cascade)
+  programaId  BigInt    @map("programa_id")
+  programa    Programa  @relation(fields: [programaId], references: [id], onDelete: Cascade)
+
+  @@id([necesidadId, programaId])
+  @@map("necesidad_programa")
+}
+
+model ProgramaCategoria {
+  programaId  BigInt    @map("programa_id")
+  programa    Programa  @relation(fields: [programaId], references: [id], onDelete: Cascade)
+  categoriaId Int       @map("categoria_id")
+  categoria   Categoria @relation(fields: [categoriaId], references: [id], onDelete: Cascade)
+
+  @@id([programaId, categoriaId])
+  @@map("programa_categoria")
+}
