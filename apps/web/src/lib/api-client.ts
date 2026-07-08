@@ -11,12 +11,12 @@ export class ApiError extends Error {
 }
 
 function getToken(): string | null {
-  return localStorage.getItem('sigerem_token');
+  return localStorage.getItem('kresis_token');
 }
 
 export function setToken(token: string | null) {
-  if (token) localStorage.setItem('sigerem_token', token);
-  else localStorage.removeItem('sigerem_token');
+  if (token) localStorage.setItem('kresis_token', token);
+  else localStorage.removeItem('kresis_token');
 }
 
 let onUnauthorized: (() => void) | null = null;

@@ -7,7 +7,7 @@ import { Button } from '@/components/ui/button';
 import { Separator } from '@/components/ui/separator';
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetDescription } from '@/components/ui/sheet';
 import { cn } from '@/lib/utils';
-import { SIGEREM_BRAND } from '@/config/brand';
+import { KRESIS_BRAND } from '@/config/brand';
 
 function SidebarNav({
   items,
@@ -69,10 +69,10 @@ function SidebarBrand() {
   return (
     <div className="p-5 border-b">
       <p className="text-xs font-medium uppercase tracking-wide text-muted-foreground">
-        {SIGEREM_BRAND.institution}
+        {KRESIS_BRAND.institution}
       </p>
-      <h1 className="text-lg font-bold text-primary">{SIGEREM_BRAND.productName}</h1>
-      <p className="text-xs text-muted-foreground mt-1">{SIGEREM_BRAND.tagline}</p>
+      <h1 className="text-lg font-bold text-primary">{KRESIS_BRAND.productName}</h1>
+      <p className="text-xs text-muted-foreground mt-1">{KRESIS_BRAND.tagline}</p>
     </div>
   );
 }
@@ -101,7 +101,7 @@ export function AppLayout() {
         <SheetContent side="left" className="w-64 p-0 flex flex-col">
           <SheetHeader className="sr-only">
             <SheetTitle>Menu de navegacion</SheetTitle>
-            <SheetDescription>Navegacion principal de SIGEREM</SheetDescription>
+            <SheetDescription>Navegacion principal de KRESIS</SheetDescription>
           </SheetHeader>
           <SidebarBrand />
           <SidebarNav items={items} onNavigate={() => setMobileOpen(false)} />
@@ -120,7 +120,7 @@ export function AppLayout() {
           >
             <Menu className="h-5 w-5" />
           </Button>
-          <span className="text-sm text-muted-foreground truncate">{SIGEREM_BRAND.fullName}</span>
+          <span className="text-sm text-muted-foreground truncate">{KRESIS_BRAND.fullName}</span>
         </header>
         <Separator />
         <main id="main-content" className="flex-1 p-4 md:p-6 overflow-auto">

@@ -8,6 +8,6 @@ export class HealthController {
   @Public()
   @Get()
   check() {
-    return { status: 'ok', service: 'sigerem-api' };
+    return { status: 'ok', service: 'kresis-api' };
   }
 }

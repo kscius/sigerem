@@ -1,6 +1,6 @@
-export const SIGEREM_BRAND = {
-  productName: 'SIGEREM',
-  fullName: 'Sistema Inteligente de Gestión de Recursos Municipales',
+export const KRESIS_BRAND = {
+  productName: 'KRESIS',
+  fullName: 'Sistema de Gestión de Recursos y Oportunidades Municipales',
   institution: 'Gobierno del Estado de Puebla',
   colors: {
     primary: '#2d6a4f',
@@ -21,7 +21,7 @@ export const SIGEREM_BRAND = {
 } as const;
 
 export function getBrandCssVars(): Record<string, string> {
-  const { colors } = SIGEREM_BRAND;
+  const { colors } = KRESIS_BRAND;
   return {
     '--brand-primary': colors.primary,
     '--brand-primary-light': colors.primaryLight,
@@ -32,7 +32,7 @@ export function getBrandCssVars(): Record<string, string> {
 }
 
 export function getChartColors(): string[] {
-  const { colors } = SIGEREM_BRAND;
+  const { colors } = KRESIS_BRAND;
   return [colors.primary, colors.primaryLight, colors.secondary, colors.accent, '#38a169', '#d69e2e', '#e53e3e'];
 }
 

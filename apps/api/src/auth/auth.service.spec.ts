@@ -30,10 +30,10 @@ describe('AuthService', () => {
   });
 
   it('login correcto retorna token', async () => {
-    const hash = await bcrypt.hash('Sigerem2024!', 10);
+    const hash = await bcrypt.hash('Kresis2024!', 10);
     prisma.usuario.findUnique.mockResolvedValue({
       id: 1n,
-      email: 'municipal@sigerem.gob.mx',
+      email: 'municipal@kresis.gob.mx',
       password: hash,
       isActive: true,
       rol: Rol.MUNICIPAL,
@@ -43,7 +43,7 @@ describe('AuthService', () => {
       dependenciaId: null,
     });
     prisma.usuario.update.mockResolvedValue({});
-    const result = await service.login({ email: 'municipal@sigerem.gob.mx', password: 'Sigerem2024!' });
+    const result = await service.login({ email: 'municipal@kresis.gob.mx', password: 'Kresis2024!' });
     expect(result.access_token).toBe('token');
   });
 

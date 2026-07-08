@@ -1,6 +1,6 @@
-# SIGEREM
+# KRESIS
 
-**Sistema Inteligente de Gestion de Recursos Municipales** — Gobierno del Estado de Puebla.
+**Sistema de Gestión de Recursos y Oportunidades Municipales** — Gobierno del Estado de Puebla.
 
 Monorepo MVP alineado con la documentacion canonica en `../Docs/` (React 19 + NestJS + PostgreSQL + Prisma).
 
@@ -49,7 +49,7 @@ pnpm run dev
 Si la base ya existia con `db push` y necesitas `migrate deploy`, ejecuta primero el baseline:
 
 ```powershell
-# Windows — desde SIGEREM/
+# Windows — desde KRESIS/
 .\scripts\prisma-baseline.ps1
 cd apps/api
 pnpm exec prisma migrate deploy
@@ -78,14 +78,14 @@ Web en http://localhost:5173 · API en http://localhost:8001/api
 
 | Rol | Email | Password |
 |-----|-------|----------|
-| Admin | admin@sigerem.gob.mx | Sigerem2024! |
-| Estatal | estatal@sigerem.gob.mx | Sigerem2024! |
-| Municipal | municipal@sigerem.gob.mx | Sigerem2024! |
+| Admin | admin@kresis.gob.mx | Kresis2024! |
+| Estatal | estatal@kresis.gob.mx | Kresis2024! |
+| Municipal | municipal@kresis.gob.mx | Kresis2024! |
 
 ## Estructura
 
 ```
-SIGEREM/
+KRESIS/
 ├── apps/
 │   ├── api/          # NestJS 11 + Prisma
 │   └── web/          # React 19 + Vite + Tailwind + shadcn/ui
@@ -106,11 +106,11 @@ Stack: React 19, Vite 7, Tailwind, shadcn/ui, Recharts, react-leaflet, react-hoo
 
 | Comando | Descripción |
 |---------|-------------|
-| `pnpm --filter @sigerem/web run dev` | Servidor de desarrollo (puerto 5173) |
-| `pnpm --filter @sigerem/web run build` | Build de producción |
-| `pnpm --filter @sigerem/web run lint` | Type-check (`tsc --noEmit`) |
-| `pnpm --filter @sigerem/web run test` | Tests unitarios (Vitest) |
-| `pnpm --filter @sigerem/web run test:e2e` | E2E Playwright (requiere stack en :8081 o `PLAYWRIGHT_BASE_URL`) |
+| `pnpm --filter @kresis/web run dev` | Servidor de desarrollo (puerto 5173) |
+| `pnpm --filter @kresis/web run build` | Build de producción |
+| `pnpm --filter @kresis/web run lint` | Type-check (`tsc --noEmit`) |
+| `pnpm --filter @kresis/web run test` | Tests unitarios (Vitest) |
+| `pnpm --filter @kresis/web run test:e2e` | E2E Playwright (requiere stack en :8081 o `PLAYWRIGHT_BASE_URL`) |
 
 ### Variables de entorno (web)
 
@@ -150,7 +150,7 @@ La lógica de acceso vive en `apps/web/src/lib/access.ts`. La capa de datos usa 
 
 ## Documentacion relacionada
 
-- `../Docs/01_PRD_SIGEREM_v1.md`
+- `../Docs/01_PRD_KRESIS_v1.md`
 - `../Docs/03_Modelo_de_Datos.md`
 - `../Docs/04_Arquitectura_Tecnica.md`
 - `../Docs/_FUENTE_DE_VERDAD.md`

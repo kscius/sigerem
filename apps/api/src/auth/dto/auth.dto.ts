@@ -3,7 +3,7 @@ import { Rol } from '@prisma/client';
 import { IsEmail, IsString, MinLength } from 'class-validator';
 
 export class LoginDto {
-  @ApiProperty({ example: 'municipal@sigerem.gob.mx' })
+  @ApiProperty({ example: 'municipal@kresis.gob.mx' })
   @IsEmail()
   email!: string;
 

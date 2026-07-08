@@ -1,25 +1,25 @@
-# SIGEREM — stack completo (PostgreSQL + API + Web)
+# KRESIS — stack completo (PostgreSQL + API + Web)
 # Uso: cp .env.example .env && docker compose up --build
-name: sigerem
+name: kresis
 
 services:
   db:
     image: postgres:16-alpine
     environment:
-      POSTGRES_USER: ${POSTGRES_USER:-sigerem}
-      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-sigerem_password}
-      POSTGRES_DB: ${POSTGRES_DB:-sigerem_db}
+      POSTGRES_USER: ${POSTGRES_USER:-kresis}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-kresis_password}
+      POSTGRES_DB: ${POSTGRES_DB:-kresis_db}
     volumes:
       - pgdata:/var/lib/postgresql/data
     ports:
       - '${POSTGRES_PORT:-5434}:5432'
     networks:
-      - sigerem_internal
+      - kresis_internal
     healthcheck:
       test:
         [
           'CMD-SHELL',
-          'pg_isready -U ${POSTGRES_USER:-sigerem} -d ${POSTGRES_DB:-sigerem_db}',
+          'pg_isready -U ${POSTGRES_USER:-kresis} -d ${POSTGRES_DB:-kresis_db}',
         ]
       interval: 5s
       timeout: 5s
@@ -34,9 +34,9 @@ services:
       - path: .env
         required: false
     environment:
-      DATABASE_URL: postgresql://${POSTGRES_USER:-sigerem}:${POSTGRES_PASSWORD:-sigerem_password}@db:5432/${POSTGRES_DB:-sigerem_db}
-      POSTGRES_USER: ${POSTGRES_USER:-sigerem}
-      POSTGRES_DB: ${POSTGRES_DB:-sigerem_db}
+      DATABASE_URL: postgresql://${POSTGRES_USER:-kresis}:${POSTGRES_PASSWORD:-kresis_password}@db:5432/${POSTGRES_DB:-kresis_db}
+      POSTGRES_USER: ${POSTGRES_USER:-kresis}
+      POSTGRES_DB: ${POSTGRES_DB:-kresis_db}
       DB_HOST: db
       DB_PORT: 5432
       SECRET_KEY: ${SECRET_KEY:-dev-secret-change-in-production}
@@ -50,7 +50,7 @@ services:
     ports:
       - '${API_PORT:-8001}:8000'
     networks:
-      - sigerem_internal
+      - kresis_internal
     depends_on:
       db:
         condition: service_healthy
@@ -77,7 +77,7 @@ services:
     ports:
       - '${WEB_PORT:-8081}:80'
     networks:
-      - sigerem_internal
+      - kresis_internal
     depends_on:
       api:
         condition: service_healthy
@@ -90,11 +90,11 @@ services:
     restart: unless-stopped
 
 networks:
-  sigerem_internal:
+  kresis_internal:
     driver: bridge
 
 volumes:
   pgdata:
-    name: sigerem_pgdata
+    name: kresis_pgdata
   uploads:
-    name: sigerem_uploads
+    name: kresis_uploads

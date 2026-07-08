@@ -1,7 +1,7 @@
 import { Bar, BarChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts';
 import type { ReportesGraficos as ReportesGraficosData } from '@/types';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { SIGEREM_BRAND } from '@/config/brand';
+import { KRESIS_BRAND } from '@/config/brand';
 
 interface ReportesGraficosProps {
   data: ReportesGraficosData;
@@ -23,7 +23,7 @@ export function ReportesGraficos({ data, showMunicipios }: ReportesGraficosProps
                 <XAxis dataKey="categoria" tick={{ fontSize: 10 }} />
                 <YAxis allowDecimals={false} />
                 <Tooltip />
-                <Bar dataKey="total" fill={SIGEREM_BRAND.colors.primary} />
+                <Bar dataKey="total" fill={KRESIS_BRAND.colors.primary} />
               </BarChart>
             </ResponsiveContainer>
           ) : (
@@ -45,7 +45,7 @@ export function ReportesGraficos({ data, showMunicipios }: ReportesGraficosProps
                   <XAxis type="number" allowDecimals={false} />
                   <YAxis type="category" dataKey="municipio" width={100} tick={{ fontSize: 10 }} />
                   <Tooltip />
-                  <Bar dataKey="total" fill={SIGEREM_BRAND.colors.secondary} />
+                  <Bar dataKey="total" fill={KRESIS_BRAND.colors.secondary} />
                 </BarChart>
               </ResponsiveContainer>
             ) : (

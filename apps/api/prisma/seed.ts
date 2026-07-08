@@ -18,7 +18,7 @@ import { readFileSync } from 'fs';
 import { join } from 'path';
 
 const prisma = new PrismaClient();
-const DEMO_PASSWORD = 'Sigerem2024!';
+const DEMO_PASSWORD = 'Kresis2024!';
 
 const CATEGORIAS = [
   { nombre: 'Infraestructura basica', slug: 'infraestructura-basica', descripcion: 'Obras publicas, pavimentacion, agua y drenaje' },
@@ -157,7 +157,7 @@ async function main() {
       create: {
         id: p.id,
         nombre: p.nombre,
-        descripcion: `Programa demo ${p.nombre} para gestion municipal en SIGEREM.`,
+        descripcion: `Programa demo ${p.nombre} para gestion municipal en KRESIS.`,
         tipo: p.tipo,
         dependenciaId: deps[p.dep],
         montoMaximo: p.monto,
@@ -203,9 +203,9 @@ async function main() {
   const puebla = municipios.find((m) => m.nombre === 'Puebla')!;
 
   const users = [
-    { username: 'admin', email: 'admin@sigerem.gob.mx', nombreCompleto: 'Administrador SIGEREM', rol: Rol.ADMIN, municipioId: null, dependenciaId: null },
-    { username: 'estatal', email: 'estatal@sigerem.gob.mx', nombreCompleto: 'Coordinador Estatal', rol: Rol.ESTATAL, municipioId: null, dependenciaId: deps['SDU'] },
-    { username: 'municipal', email: 'municipal@sigerem.gob.mx', nombreCompleto: 'Enlace Municipal Puebla', rol: Rol.MUNICIPAL, municipioId: puebla.id, dependenciaId: null },
+    { username: 'admin', email: 'admin@kresis.gob.mx', nombreCompleto: 'Administrador KRESIS', rol: Rol.ADMIN, municipioId: null, dependenciaId: null },
+    { username: 'estatal', email: 'estatal@kresis.gob.mx', nombreCompleto: 'Coordinador Estatal', rol: Rol.ESTATAL, municipioId: null, dependenciaId: deps['SDU'] },
+    { username: 'municipal', email: 'municipal@kresis.gob.mx', nombreCompleto: 'Enlace Municipal Puebla', rol: Rol.MUNICIPAL, municipioId: puebla.id, dependenciaId: null },
   ] as const;
 
   for (const u of users) {
@@ -227,7 +227,7 @@ async function main() {
     },
   });
 
-  const municipal = await prisma.usuario.findUniqueOrThrow({ where: { email: 'municipal@sigerem.gob.mx' } });
+  const municipal = await prisma.usuario.findUniqueOrThrow({ where: { email: 'municipal@kresis.gob.mx' } });
 
   const notificacionesDefault = {
     emailAlertasExpedientes: true,
@@ -262,8 +262,8 @@ async function main() {
     },
   });
 
-  const admin = await prisma.usuario.findUniqueOrThrow({ where: { email: 'admin@sigerem.gob.mx' } });
-  const estatal = await prisma.usuario.findUniqueOrThrow({ where: { email: 'estatal@sigerem.gob.mx' } });
+  const admin = await prisma.usuario.findUniqueOrThrow({ where: { email: 'admin@kresis.gob.mx' } });
+  const estatal = await prisma.usuario.findUniqueOrThrow({ where: { email: 'estatal@kresis.gob.mx' } });
   const municipioByNombre = new Map(municipios.map((m) => [m.nombre, m.id]));
   const pueblaId = municipioByNombre.get('Puebla')!;
   const tehuacanId = municipioByNombre.get('Tehuacán')!;
@@ -464,7 +464,7 @@ async function main() {
     });
   }
 
-  console.log('Seed SIGEREM completado.');
+  console.log('Seed KRESIS completado.');
   console.log(`Usuarios demo (password: ${DEMO_PASSWORD}):`);
   for (const u of users) console.log(`  - ${u.email} (${u.rol})`);
 }

@@ -1,15 +1,15 @@
 {
-  "name": "sigerem",
+  "name": "kresis",
   "private": true,
   "version": "1.0.0",
-  "description": "SIGEREM - Sistema Inteligente de Gestion de Recursos Municipales",
+  "description": "KRESIS - Sistema de Gestión de Recursos y Oportunidades Municipales",
   "scripts": {
     "dev": "pnpm -r --parallel run dev",
-    "dev:web": "pnpm --filter @sigerem/web dev",
-    "dev:api": "pnpm --filter @sigerem/api dev",
+    "dev:web": "pnpm --filter @kresis/web dev",
+    "dev:api": "pnpm --filter @kresis/api dev",
     "build": "pnpm -r run build",
     "lint": "pnpm -r run lint",
-    "test": "pnpm --filter @sigerem/api test"
+    "test": "pnpm --filter @kresis/api test"
   },
   "engines": {
     "node": ">=20"

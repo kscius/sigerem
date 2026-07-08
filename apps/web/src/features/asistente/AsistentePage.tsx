@@ -2,7 +2,7 @@ import { useCallback, useState } from 'react';
 import { PageState } from '@/components/PageState';
 import { useAsyncData } from '@/hooks/use-async-data';
 import { consultarAsistente, fetchAsistenteEstado, fetchAsistenteSugerencias } from '@/lib/api';
-import { SIGEREM_BRAND } from '@/config/brand';
+import { KRESIS_BRAND } from '@/config/brand';
 import { AsistenteChat, type ChatMessage } from './AsistenteChat';
 import { AsistenteEstadoBadge } from './AsistenteEstado';
 import { toast } from 'sonner';
@@ -17,7 +17,7 @@ export function AsistentePage() {
   const loader = useCallback(async () => {
     const [estado, sugerencias] = await Promise.all([
       fetchAsistenteEstado().catch(() => ({ disponible: true })),
-      fetchAsistenteSugerencias().catch(() => [...SIGEREM_BRAND.assistantSuggestions]),
+      fetchAsistenteSugerencias().catch(() => [...KRESIS_BRAND.assistantSuggestions]),
     ]);
     return { estado, sugerencias };
   }, []);

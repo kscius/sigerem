@@ -7,7 +7,7 @@ FROM base AS deps
 COPY package.json pnpm-workspace.yaml ./
 COPY apps/api/package.json ./apps/api/
 COPY apps/web/package.json ./apps/web/
-RUN pnpm install --filter @sigerem/api... --no-frozen-lockfile
+RUN pnpm install --filter @kresis/api... --no-frozen-lockfile
 
 FROM deps AS build
 COPY apps/api ./apps/api

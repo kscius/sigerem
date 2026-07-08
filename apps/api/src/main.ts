@@ -43,8 +43,8 @@ async function bootstrap() {
   app.enableCors({ origin: corsOrigins, credentials: true });
 
   const config = new DocumentBuilder()
-    .setTitle('SIGEREM API')
-    .setDescription('Sistema Inteligente de Gestion de Recursos Municipales')
+    .setTitle('KRESIS API')
+    .setDescription('Sistema de Gestion de Recursos Municipales')
     .setVersion('1.0')
     .addBearerAuth()
     .build();
@@ -52,7 +52,7 @@ async function bootstrap() {
 
   const port = Number(process.env.PORT ?? 8000);
   await app.listen(port);
-  console.log(`SIGEREM API listening on http://localhost:${port}/api`);
+  console.log(`KRESIS API listening on http://localhost:${port}/api`);
 }
 
 bootstrap();

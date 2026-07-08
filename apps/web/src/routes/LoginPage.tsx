@@ -10,7 +10,7 @@ import { Label } from '@/components/ui/label';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 
 export function LoginPage() {
-  const [email, setEmail] = useState('municipal@sigerem.gob.mx');
+  const [email, setEmail] = useState('municipal@kresis.gob.mx');
   const [password, setPassword] = useState('');
   const [loading, setLoading] = useState(false);
   const { login } = useAuth();
@@ -40,9 +40,9 @@ export function LoginPage() {
           <div className="mx-auto mb-2 h-14 w-14 rounded-xl bg-primary flex items-center justify-center text-2xl font-bold text-primary-foreground">
             S
           </div>
-          <CardTitle className="text-2xl text-primary">SIGEREM</CardTitle>
+          <CardTitle className="text-2xl text-primary">KRESIS</CardTitle>
           <CardDescription>
-            Sistema Inteligente de Gestion de Recursos Municipales
+            Sistema de Gestion de Recursos Municipales
           </CardDescription>
         </CardHeader>
         <CardContent>
@@ -79,7 +79,7 @@ export function LoginPage() {
               {loading ? 'Ingresando...' : 'Iniciar sesion'}
             </Button>
             <p className="text-xs text-center text-muted-foreground">
-              Demo: municipal@sigerem.gob.mx / Sigerem2024!
+              Demo: municipal@kresis.gob.mx / Kresis2024!
             </p>
           </form>
         </CardContent>

@@ -36,7 +36,7 @@ export function App() {
   if (loading) {
     return (
       <div className="min-h-screen flex items-center justify-center text-muted-foreground" role="status">
-        Cargando SIGEREM...
+        Cargando KRESIS...
       </div>
     );
   }

@@ -105,7 +105,7 @@ export async function fetchMunicipiosPrioritarios(): Promise<MunicipioPrioritari
 
 export async function downloadDashboardExport(): Promise<void> {
   const { blob, filename } = await apiFetchBlob('/dashboard/exportar?formato=csv');
-  triggerBlobDownload(blob, filename ?? 'dashboard-sigerem.csv');
+  triggerBlobDownload(blob, filename ?? 'dashboard-kresis.csv');
 }
 
 /** @alias downloadDashboardExport */

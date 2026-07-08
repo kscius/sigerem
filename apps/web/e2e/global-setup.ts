@@ -6,7 +6,7 @@ export default async function globalSetup(): Promise<void> {
   const apiDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../api');
   const databaseUrl =
     process.env.DATABASE_URL ??
-    'postgresql://sigerem:sigerem_password@localhost:5434/sigerem_db';
+    'postgresql://kresis:kresis_password@localhost:5434/kresis_db';
 
   try {
     execSync('pnpm prisma:seed', {

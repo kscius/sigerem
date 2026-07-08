@@ -1,11 +1,11 @@
 import { type APIRequestContext, type Page, test } from '@playwright/test';
 
-export const DEMO_PASSWORD = 'Sigerem2024!';
+export const DEMO_PASSWORD = 'Kresis2024!';
 
 export const DEMO_USERS = {
-  admin: 'admin@sigerem.gob.mx',
-  estatal: 'estatal@sigerem.gob.mx',
-  municipal: 'municipal@sigerem.gob.mx',
+  admin: 'admin@kresis.gob.mx',
+  estatal: 'estatal@kresis.gob.mx',
+  municipal: 'municipal@kresis.gob.mx',
 } as const;
 
 const apiOrigin = process.env.PLAYWRIGHT_API_URL ?? 'http://localhost:8001';

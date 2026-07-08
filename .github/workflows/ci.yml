@@ -20,10 +20,10 @@ jobs:
           cache: pnpm
           cache-dependency-path: pnpm-lock.yaml
       - run: pnpm install --frozen-lockfile
-      - run: pnpm --filter @sigerem/api prisma:generate
-      - run: pnpm --filter @sigerem/api lint
-      - run: pnpm --filter @sigerem/api build
-      - run: pnpm --filter @sigerem/api test
+      - run: pnpm --filter @kresis/api prisma:generate
+      - run: pnpm --filter @kresis/api lint
+      - run: pnpm --filter @kresis/api build
+      - run: pnpm --filter @kresis/api test
 
   web:
     runs-on: ubuntu-latest
@@ -38,8 +38,8 @@ jobs:
           cache: pnpm
           cache-dependency-path: pnpm-lock.yaml
       - run: pnpm install --frozen-lockfile
-      - run: pnpm --filter @sigerem/web exec tsc --noEmit
-      - run: pnpm --filter @sigerem/web build
+      - run: pnpm --filter @kresis/web exec tsc --noEmit
+      - run: pnpm --filter @kresis/web build
 
   docker:
     runs-on: ubuntu-latest

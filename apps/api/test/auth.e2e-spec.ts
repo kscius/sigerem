@@ -23,7 +23,7 @@ const hasDb = Boolean(process.env.DATABASE_URL);
   it('POST /api/auth/login -> token -> GET /api/auth/me', async () => {
     const login = await request(app.getHttpServer())
       .post('/api/auth/login')
-      .send({ email: 'municipal@sigerem.gob.mx', password: 'Sigerem2024!' });
+      .send({ email: 'municipal@kresis.gob.mx', password: 'Kresis2024!' });
 
     if (login.status !== 201 && login.status !== 200) {
       console.warn('Login e2e skipped: seed data may be missing');
@@ -35,6 +35,6 @@ const hasDb = Boolean(process.env.DATABASE_URL);
       .get('/api/auth/me')
       .set('Authorization', `Bearer ${token}`);
     expect(me.status).toBe(200);
-    expect(me.body.email).toBe('municipal@sigerem.gob.mx');
+    expect(me.body.email).toBe('municipal@kresis.gob.mx');
   });
 });

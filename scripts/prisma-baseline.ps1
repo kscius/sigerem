@@ -1,5 +1,5 @@
 # Marca migraciones como aplicadas en una BD creada previamente con `prisma db push`.
-# Uso: desde SIGEREM/apps/api con DATABASE_URL configurado.
+# Uso: desde KRESIS/apps/api con DATABASE_URL configurado.
 Set-StrictMode -Version Latest
 $ErrorActionPreference = 'Stop'
 

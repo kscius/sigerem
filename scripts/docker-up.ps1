@@ -9,4 +9,4 @@ if (-not (Test-Path ".env")) {
 
 docker compose config | Out-Null
 docker compose up --build -d
-Write-Host "SIGEREM: http://localhost:8081  |  API: http://localhost:8001/api/docs"
+Write-Host "KRESIS: http://localhost:8081  |  API: http://localhost:8001/api/docs"

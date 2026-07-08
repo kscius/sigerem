@@ -10,7 +10,7 @@ fi
 
 echo "Waiting for PostgreSQL..."
 for i in $(seq 1 60); do
-  if pg_isready -h "${DB_HOST:-db}" -p "${DB_PORT:-5432}" -U "${POSTGRES_USER:-sigerem}" -d "${POSTGRES_DB:-sigerem_db}" >/dev/null 2>&1; then
+  if pg_isready -h "${DB_HOST:-db}" -p "${DB_PORT:-5432}" -U "${POSTGRES_USER:-kresis}" -d "${POSTGRES_DB:-kresis_db}" >/dev/null 2>&1; then
     echo "Database is ready."
     break
   fi
@@ -37,5 +37,5 @@ if [ -f "prisma/seed.ts" ]; then
   npx prisma db seed || echo "Seed skipped (already seeded or seed error)."
 fi
 
-echo "Starting SIGEREM API..."
+echo "Starting KRESIS API..."
 exec node dist/main.js
