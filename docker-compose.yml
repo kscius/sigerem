@@ -72,6 +72,8 @@ services:
       dockerfile: apps/web/Dockerfile
       args:
         VITE_API_URL: /api
+    environment:
+      API_UPSTREAM: ${API_UPSTREAM:-api:8000}
     ports:
       - '${WEB_PORT:-8081}:80'
     networks:
